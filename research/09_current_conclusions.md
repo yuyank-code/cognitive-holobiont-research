@@ -1,4 +1,4 @@
-# Current Conclusions — updated 2026-11-27 (baseline established 2026-09-11)
+# Current Conclusions — updated 2026-11-28 (baseline established 2026-09-11)
 
 ## High-confidence conclusions
 
@@ -185,3 +185,40 @@ No strong claim in the originating treatise should be upgraded to established st
 11. Heart may coordinate modes but cannot be the only safety authority. Local effect gateways must enforce action contracts during coordinator failure or partition; the policy root, journal, gateway and verifier are themselves fault-injection targets.
 12. The next decisive experiment is a 3–5 organ hidden-fault suite comparing predeclared degradation modes, retry/backoff, circuit breakers, quality gates, policy contracts and whole-system halt under matched budgets and multi-root/non-atomic faults.
 13. No evidence in this pass establishes zero downtime, universal graceful recovery, complete self-healing, AGI, consciousness or immortality.
+
+
+## Pass 43 updates — distributed control and continuity
+
+### High-confidence additions
+1. Semantic agreement among organs and protocol agreement about authoritative state are different problems and require different mechanisms.
+2. LLM-generated votes should not be treated as a consensus protocol for membership, policy, revocation, or irreversible external-effect commits.
+3. A replaceable coordinator needs a recoverable committed log, epochs/terms, quorum semantics, and stale-leader fencing; election alone does not preserve continuity.
+4. During partitions, critical shared writes and irreversible actions need a declared consistency policy. If a node cannot prove current authority, it must fail closed for protected effects.
+5. Identity, authorization, liveness, capability, semantic truthfulness, and operational reliability must be separate trust dimensions.
+6. Cryptographic signatures and hash-linked traces can establish origin and tamper evidence, but do not prove semantic truth.
+7. Task completion, semantic correctness, protocol safety, and liveness must be reported separately.
+
+### Medium-confidence additions
+1. A small replicated constitutional control plane may preserve operational continuity while leaving cognition distributed.
+2. Task-local coordinators plus a replicated log may be a better near-term design than trying to eliminate all leaders.
+3. Eventual consistency/CRDTs may be suitable for non-authoritative observations and telemetry, but not blanket substitutes for policy, membership, revocation, or external-effect commits.
+4. Web-of-trust can help establish identity relationships, but alive-peer precision should not be interpreted as honesty or competence.
+5. Fencing tokens and idempotency should be part of the action gateway contract for non-atomic external effects.
+
+### Methodological corrections
+1. PANDA's 100% completion under injected crashes is not 100% answer correctness; its F1 remains below 100 in those conditions.
+2. PANDA's HotPotQA evaluation uses 10 GPT-5.4-mini workers, so it does not establish performance of independently trained heterogeneous specialist organs.
+3. PANDA's TLA+ verification concerns modeled protocol properties under fairness assumptions, not the truth of LLM-generated plans or answers.
+4. The November 2026 decentralized-delegation attack paper's 98% average attribution recall is paired with 83% precision and relies on a trusted LLM auditor plus a restricted threat model.
+5. FLP/CAP claims must be stated with their assumptions; they are not generic claims that distributed systems cannot make progress or provide availability in normal conditions.
+
+### New unresolved questions
+1. What is the minimum replicated control plane needed to preserve task and memory continuity without creating a new bottleneck?
+2. Which Holobiont state requires linearizable commits, and which can be provisional/eventual?
+3. Can a task-local coordinator be replaced without state loss, duplicate side effects, or accepting stale writes?
+4. How should trust roots, membership, and keys be rotated after compromise?
+5. Does the replicated control plane outperform a single durable coordinator with warm standby under the actual target failure distribution?
+6. What operational definition of collective identity remains after leader and organ replacement, beyond durable logs, memory lineage, and capability preservation?
+
+### Architecture decision
+Prefer a Replicated Constitutional Control Plane with replaceable task-local coordinators, versioned commit log, quorum-backed epochs, fencing, idempotent effect gateways, and explicit partition modes. Keep semantic deliberation plural and evidence-based; keep authoritative control deterministic and auditable.

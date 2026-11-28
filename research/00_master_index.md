@@ -1,12 +1,33 @@
 # Master Research Index
 
-Latest committed pass: **Pass 42 — 2026-11-27**. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
+Latest committed pass: **Pass 43 — 2026-11-28**. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
 
 ## Current synthesis — Pass 42
 
 The near-term architecture should be a task-conditioned, resilience-aware federation with explicit task/action contracts and a predeclared graceful-degradation ladder. Reliability is a path property: every action must satisfy identity, authority, data scope, budget, preconditions, required evidence and approval. Endpoint success does not erase unsafe intermediate actions. Delegation must narrow permissions and atomically conserve budgets; non-atomic external actions require postcondition verification before retry.
 
 The five modes are full federation, communication-degraded, specialist-degraded, read-only/no-side-effects, and safe pause/abstain. The mode selector may maximize useful task value only inside hard safety, authorization, provenance and resource constraints. If no mode is admissible, pause rather than silently fabricate missing capability. Local effect enforcement must remain safe if Heart or the central control plane fails.
+
+
+## Current synthesis — Pass 43
+
+The Treatise's replaceable Speaker idea needs a formal operational continuity mechanism. Separate semantic consensus (which claim/plan is best supported) from protocol consensus (which membership, policy, task, memory-revocation, or effect transition is committed). LLMs may propose and challenge; they must not serve as the protocol that commits authoritative state.
+
+The proposed Replicated Constitutional Control Plane maintains a versioned replicated log, membership and policy epochs, task commits, revocations, and external-effect records. Task-local coordinators are replaceable; fencing tokens reject stale leaders. During a partition, only a valid quorum may commit critical shared state; minority partitions may continue provisional read-only reasoning but must not authorize irreversible actions. This refines Pass 42: local effect gateways must validate current quorum-backed authority rather than rely on stale local policy copies.
+
+PANDA (arXiv preprint) provides bounded evidence for decentralized discovery, task-local orchestration, and crash recovery, but its HotPotQA experiments use 10 GPT-5.4-mini workers and 100% completion does not mean 100% correctness. A companion November 2026 preprint shows that malicious hop-by-hop agents can corrupt tasks, inflate costs, and leak memory; cryptographic traces establish provenance, not semantic truth. LLM-only consensus remains fragile in a controlled scalar game. Classical FLP/CAP limits must be reflected in declared partition behavior.
+
+## Pass 43 artifacts — 2026-11-28
+
+- research/automation_pass43_2026-11-28.md
+- research/claim_evidence_matrix_pass43_addendum.md
+- research/contradictions_open_problems_pass43.md
+- mathematics/pass43_replicated_control_and_continuity.md
+- experiments/pass43_distributed_control_backlog.md
+- falsification/pass43_control_plane_continuity.md
+- sources/pass43_source_ledger.md
+- literature_map/pass43_distributed_control.md
+- architecture/pass43_replicated_constitutional_control_plane.md
 
 ## Current synthesis
 

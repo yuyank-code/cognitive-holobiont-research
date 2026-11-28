@@ -71,24 +71,24 @@ The originating document, The_Cognitive_Holobiont_Treatise.pdf, is the project's
 
 ## Latest research pass
 
-**Pass 42 — 2026-11-27** investigates reliability contracts and graceful degradation: how the Cognitive Holobiont should preserve safe, useful operation when organs, links, tools, verifiers or control-plane services are partially unavailable.
+**Pass 43 — 2026-11-28** investigates distributed control, quorum, and operational continuity when the Speaker/Heart fails, the network partitions, or a malicious organ delegates work.
 
-New evidence includes TraceProbe (peer-reviewed EMNLP 2026), OpsAgent (IEEE ICAISET 2026; abstract-level review), and the arXiv preprints Policy Algebra, MAS-FIRE, AgentTrace, Compound AI System Reliability, Verified Tool Calls and the Trace-Based Assurance Framework.
+New evidence includes PANDA (arXiv preprint), Attacks and Defenses in Decentralized Multi-Agent Systems (arXiv preprint, 18 November 2026), Can AI Agents Agree? (arXiv preprint), the peer-reviewed ICML 2026 position paper on concurrency control, and foundational FLP, CAP, and Raft results.
 
-The central conclusion is that **reliable capability is a property of the complete execution path, while graceful degradation is a constrained choice among predeclared service modes**. Endpoint-safe results can hide unsafe intermediate actions. Delegation should narrow permissions and atomically conserve budgets. Circuit breakers and quality gates can limit cascades, but governance introduces false-intervention, latency and task-completion trade-offs. Non-atomic tool timeouts require postcondition verification before retry.
+The central conclusion is that **semantic consensus and protocol consensus are different problems**. LLM organs may propose and challenge hypotheses, but membership, policy, task commits, revocations, and external-effect authority require explicit replicated-state semantics. PANDA shows bounded decentralized team assembly and crash recovery; its 100% completion under injected crashes does not mean 100% correctness, and its trusted-peer precision measures liveness rather than honesty. A companion preprint shows that a single malicious hop-by-hop agent can corrupt task execution, inflate cost, or leak memory; signed traces improve provenance but do not make signed content true.
 
-The proposed architecture defines five modes: full federation, communication-degraded, specialist-degraded, read-only/no-side-effects, and safe pause/abstain. It must preserve hard safety, authorization, evidence and provenance constraints in every mode; if no admissible mode remains, it should pause rather than silently fabricate missing capability.
+The proposed Replicated Constitutional Control Plane uses a versioned commit log, replaceable task-local coordinators, quorum-backed epochs, fencing, idempotent effects, and declared partition modes. A minority partition may continue provisional read-only reasoning but cannot commit critical shared state or irreversible actions. This refines Pass 42: local gateways must validate current authority, not rely blindly on stale local policy copies.
 
 Artifacts:
-- research/automation_pass42_2026-11-27.md
-- research/claim_evidence_matrix_pass42_addendum.md
-- research/contradictions_open_problems_pass42.md
-- mathematics/pass42_reliability_contracts_and_graceful_degradation.md
-- experiments/pass42_contracts_degraded_mode_backlog.md
-- falsification/pass42_graceful_degradation.md
-- sources/pass42_source_ledger.md
-- literature_map/pass42_reliability_contracts.md
-- architecture/pass42_contract_driven_graceful_degradation.md
+- research/automation_pass43_2026-11-28.md
+- research/claim_evidence_matrix_pass43_addendum.md
+- research/contradictions_open_problems_pass43.md
+- mathematics/pass43_replicated_control_and_continuity.md
+- experiments/pass43_distributed_control_backlog.md
+- falsification/pass43_control_plane_continuity.md
+- sources/pass43_source_ledger.md
+- literature_map/pass43_distributed_control.md
+- architecture/pass43_replicated_constitutional_control_plane.md
 
 ## Earlier research passes
 
