@@ -222,3 +222,19 @@ No strong claim in the originating treatise should be upgraded to established st
 
 ### Architecture decision
 Prefer a Replicated Constitutional Control Plane with replaceable task-local coordinators, versioned commit log, quorum-backed epochs, fencing, idempotent effect gateways, and explicit partition modes. Keep semantic deliberation plural and evidence-based; keep authoritative control deterministic and auditable.
+
+
+## Pass 44 update — 2026-11-29: operational continuity and migration
+
+1. Continuity must be decomposed into lineage, evidence/memory, behavioral/capability, external-effect, and service continuity. A single “identity score” hides important failure modes.
+2. A persistent substrate \(P=(I,M,B)\) can be separated from replaceable reasoner, harness, host and interaction surfaces. This supports mechanical migration when lineage, memory ancestry, body revision and authority transfer are validated; it does not prove behavioral invariance.
+3. Model replacement can cause action-level compliance drift even with identical external persona/memory/rules. Verbal self-report may saturate and conceal drift; action-level conformance is required per model pair and task domain.
+4. Memory portability is representation- and direction-dependent. Fixed schemas transferred stably in one narrow study; free-form notes showed directional changes; mixed embedding indexes silently lost retrieval quality. Preserve raw source events and version every derived projection.
+5. Raw history enables repair of information omitted during summary construction, but it creates storage/privacy costs. Deletion and retention policy must be explicit.
+6. Harness state is itself a continual-learning object. Prompts, memory, skills, capability maps and routing can forget old behavior while model weights remain frozen. Version and regression-test the complete harness.
+7. Exactly-once external effects cannot be guaranteed by prompt instructions or read-back alone under late commits without bounded in-flight semantics. Use destination-side idempotency keys, durable receipts and reconciliation; otherwise fail closed on ambiguous high-risk actions.
+8. Event sourcing is a useful memory-lineage pattern: raw events are evidence, curated decisions are durable knowledge, and summaries/read models are projections. A raw event log is not a semantically true world model.
+9. State-transfer audit points should include context assembly, retrieval, compaction, memory consolidation, delegation, rollback, checkpoint and model migration—not only model/tool lifecycle spans.
+10. Migration should be transactional: quiesce, fence, checkpoint, validate, bind, rehydrate, action-level conformance, canary, single promotion point, effect reconciliation, resume.
+11. The next decisive test is a model × harness × host × memory-format migration matrix with hidden action-level oracles, raw-history retention ablations, embedding-version changes, stale-source reconnects, and non-atomic external effects.
+12. No evidence in this pass establishes consciousness, metaphysical identity, universal behavioral portability, exactly-once effects against arbitrary tools, or full Holobiont continuity.

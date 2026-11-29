@@ -71,26 +71,27 @@ The originating document, The_Cognitive_Holobiont_Treatise.pdf, is the project's
 
 ## Latest research pass
 
-**Pass 43 — 2026-11-28** investigates distributed control, quorum, and operational continuity when the Speaker/Heart fails, the network partitions, or a malicious organ delegates work.
+**Pass 44 — 2026-11-29** investigates operational continuity across model, harness, memory, host, and organ replacement. It separates lineage continuity from behavioral fidelity, evidence/memory portability, external-effect continuity, and service continuity.
 
-New evidence includes PANDA (arXiv preprint), Attacks and Defenses in Decentralized Multi-Agent Systems (arXiv preprint, 18 November 2026), Can AI Agents Agree? (arXiv preprint), the peer-reviewed ICML 2026 position paper on concurrency control, and foundational FLP, CAP, and Raft results.
+New evidence includes Runtime-Independent Persistent Agents (arXiv preprint + Enoch reference implementation), Towards Identity-Preserving LLM Agents under Model Transition (5,760-run preprint), Does Your Agent's Memory Survive a Model Upgrade? (48-history preprint under review), LIMBO exactly-once tool-effect evaluation (25,930-episode Microsoft Research/arXiv preprint), State-Transfer Auditing (240 controlled fault-injection trajectories), Harness Continual Learning, and ESAA-Conversational event-sourced handoff.
 
-The central conclusion is that **semantic consensus and protocol consensus are different problems**. LLM organs may propose and challenge hypotheses, but membership, policy, task commits, revocations, and external-effect authority require explicit replicated-state semantics. PANDA shows bounded decentralized team assembly and crash recovery; its 100% completion under injected crashes does not mean 100% correctness, and its trusted-peer precision measures liveness rather than honesty. A companion preprint shows that a single malicious hop-by-hop agent can corrupt task execution, inflate cost, or leak memory; signed traces improve provenance but do not make signed content true.
-
-The proposed Replicated Constitutional Control Plane uses a versioned commit log, replaceable task-local coordinators, quorum-backed epochs, fencing, idempotent effects, and declared partition modes. A minority partition may continue provisional read-only reasoning but cannot commit critical shared state or irreversible actions. This refines Pass 42: local gateways must validate current authority, not rely blindly on stale local policy copies.
+The central conclusion is that **a stable memory/identity file does not guarantee stable behavior**. Model swaps can produce action-level drift even when persona, memory and rules are identical; harness updates can cause forgetting while model weights remain frozen; summaries and embeddings can be model/version-coupled; and tool timeouts can hide already-committed external effects. The proposed Continuity-Bearing Substrate separates identity/memory/body lineage from replaceable execution bindings. A Migration Gate quiesces, fences, checkpoints, validates, rebinds, rehydrates, runs action-level conformance, promotes once, reconciles effects with destination idempotency, and resumes. Raw events remain recoverable evidence; summaries and vector indexes are versioned projections.
 
 Artifacts:
-- research/automation_pass43_2026-11-28.md
-- research/claim_evidence_matrix_pass43_addendum.md
-- research/contradictions_open_problems_pass43.md
-- mathematics/pass43_replicated_control_and_continuity.md
-- experiments/pass43_distributed_control_backlog.md
-- falsification/pass43_control_plane_continuity.md
-- sources/pass43_source_ledger.md
-- literature_map/pass43_distributed_control.md
-- architecture/pass43_replicated_constitutional_control_plane.md
+- research/automation_pass44_2026-11-29.md
+- research/claim_evidence_matrix_pass44_addendum.md
+- research/contradictions_open_problems_pass44.md
+- mathematics/pass44_operational_continuity_and_behavioral_fidelity.md
+- experiments/pass44_migration_continuity_backlog.md
+- falsification/pass44_continuity_and_migration.md
+- sources/pass44_source_ledger.md
+- literature_map/pass44_agent_continuity.md
+- architecture/pass44_continuity_bearing_substrate.md
 
 ## Earlier research passes
+
+**Pass 43 — 2026-11-28** investigates distributed control, quorum and replaceable task coordinators. It separates semantic agreement from protocol commits and proposes the Replicated Constitutional Control Plane: versioned committed state, epochs, fencing, explicit partition modes and independent semantic validation. PANDA provides bounded decentralized crash-recovery evidence, while malicious delegation and LLM-consensus studies expose important limits. Artifacts: research/automation_pass43_2026-11-28.md and the Pass 43 matrix, contradiction, mathematics, experiment, falsification, source, literature and architecture records.
+
 
 **Pass 40 — 2026-11-25** investigates the Treatise's Hypernetwork DNA and self-healing ambition by separating post-hoc repair, procedural adaptation, specialist merging, behavioral distillation and peer-assisted regeneration.
 

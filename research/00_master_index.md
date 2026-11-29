@@ -1,6 +1,6 @@
 # Master Research Index
 
-Latest committed pass: **Pass 43 — 2026-11-28**. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
+Latest committed pass: **Pass 44 — 2026-11-29**. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
 
 ## Current synthesis — Pass 42
 
@@ -127,3 +127,24 @@ Artifacts:
 - sources/pass42_source_ledger.md
 - literature_map/pass42_reliability_contracts.md
 - architecture/pass42_contract_driven_graceful_degradation.md
+
+
+## Current synthesis — Pass 44
+
+The Pass 43 Replicated Constitutional Control Plane preserves authoritative state transitions, but it does not by itself preserve how replacement organs interpret or enact that state. Pass 44 separates five continuity dimensions: lineage, evidence/memory, behavior/capability, external effects, and service continuity. A persistent substrate \(P=(I,M,B)\) is distinct from replaceable reasoner/harness/host bindings. Model swaps require action-level conformance; memory projections require schema/embedding version checks and source ancestry; external writes require destination idempotency and durable receipts.
+
+New preprints show pair-dependent behavioral drift under fixed persona/memory/rules, direction-sensitive memory portability, harness-level forgetting with frozen weights, and duplicate side effects when tool writes time out or are delivered twice. Event-sourced handoff offers a bounded engineering pattern, while state-transfer audit records expose compaction, consolidation, delegation and rollback as reliability boundaries.
+
+The proposed Continuity-Bearing Substrate and Migration Gate preserve raw event evidence, versioned projections, authority epochs and pending-effect state. Migration follows quiesce/fence/checkpoint/validate/bind/rehydrate/conformance/canary/promote/reconcile/resume. Operational lineage continuity and behavioral fidelity are reported separately; neither establishes consciousness or metaphysical identity.
+
+## Pass 44 artifacts — 2026-11-29
+
+- research/automation_pass44_2026-11-29.md
+- research/claim_evidence_matrix_pass44_addendum.md
+- research/contradictions_open_problems_pass44.md
+- mathematics/pass44_operational_continuity_and_behavioral_fidelity.md
+- experiments/pass44_migration_continuity_backlog.md
+- falsification/pass44_continuity_and_migration.md
+- sources/pass44_source_ledger.md
+- literature_map/pass44_agent_continuity.md
+- architecture/pass44_continuity_bearing_substrate.md
