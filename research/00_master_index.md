@@ -1,6 +1,6 @@
 # Master Research Index
 
-Latest committed pass: **Pass 44 — 2026-11-29**. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
+Latest committed pass: **Pass 45 — 2026-11-30**. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
 
 ## Current synthesis — Pass 42
 
@@ -148,3 +148,26 @@ The proposed Continuity-Bearing Substrate and Migration Gate preserve raw event 
 - sources/pass44_source_ledger.md
 - literature_map/pass44_agent_continuity.md
 - architecture/pass44_continuity_bearing_substrate.md
+
+
+## Current synthesis — Pass 45
+
+Resource governance is now separated into three coupled control loops: (1) task-progress routing chooses the next organ/action using estimated marginal verified progress and remaining task budget; (2) global admission/fairness allocates root-task entitlements and prevents starvation; (3) physical placement/runtime scheduling accounts for model residency, GPU capability, queueing, KV/cache, prefill/decode interference, model loading and transfer.
+
+New peer-reviewed evidence: ProgRouter (Findings EMNLP 2026) demonstrates online progress-guided model routing under task-specific energy/time budgets; LLM-as-Scheduler (ACL 2026) uses a lightweight gate plus an LLM scheduler to avoid unnecessary fixed workflow stages. New preprints: Duru defines root-task normalized slowdown and cross-layer fairness; GoodServe performs global deadline-goodput routing over heterogeneous GPUs; Latency-Aware Orchestration schedules a physical execution graph; an approximate queueing model estimates SLO latency and autoscaling needs.
+
+The proposed Resource-Aware Orchestration Plane (RAOP) contains a task-progress router, admission/fairness controller, physical placement scheduler, runtime feedback controller and deterministic resource ledger. Child organs consume their root task's budget and entitlement; spawning more agents must not create more global share. Fairness is a starvation guard under declared service classes, not equal compute for all organs. Resource accounting must include tokens, GPU/CPU time, memory/KV, model loading, network, energy, tools and verification.
+
+Evidence remains bounded: ProgRouter and LAS use benchmark-specific workflows/model pools; Duru and GoodServe are preprints; GoodServe's large 512-instance result is simulation while its physical testbed has four GPUs; queueing approximations can be optimistic under bursty arrivals. The layered RAOP has not been tested on a persistent heterogeneous organ federation.
+
+## Pass 45 artifacts — 2026-11-30
+
+- research/automation_pass45_2026-11-30.md
+- research/claim_evidence_matrix_pass45_addendum.md
+- research/contradictions_open_problems_pass45.md
+- mathematics/pass45_resource_allocation_and_fairness.md
+- experiments/pass45_resource_scheduling_backlog.md
+- falsification/pass45_resource_governance.md
+- sources/pass45_source_ledger.md
+- literature_map/pass45_resource_aware_orchestration.md
+- architecture/pass45_resource_aware_orchestration_plane.md
