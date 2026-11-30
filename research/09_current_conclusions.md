@@ -1,4 +1,4 @@
-# Current Conclusions — updated 2026-11-28 (baseline established 2026-09-11)
+# Current Conclusions — updated 2026-11-30 (baseline established 2026-09-11)
 
 ## High-confidence conclusions
 
@@ -238,3 +238,31 @@ Prefer a Replicated Constitutional Control Plane with replaceable task-local coo
 10. Migration should be transactional: quiesce, fence, checkpoint, validate, bind, rehydrate, action-level conformance, canary, single promotion point, effect reconciliation, resume.
 11. The next decisive test is a model × harness × host × memory-format migration matrix with hidden action-level oracles, raw-history retention ablations, embedding-version changes, stale-source reconnects, and non-atomic external effects.
 12. No evidence in this pass establishes consciousness, metaphysical identity, universal behavioral portability, exactly-once effects against arbitrary tools, or full Holobiont continuity.
+
+
+## Pass 45 update — 2026-11-30: resource-aware orchestration
+
+1. Resource governance must separate task-progress routing, global admission/fairness, and physical placement/runtime scheduling. These are coupled control loops, not one generic router.
+2. ProgRouter (Findings EMNLP 2026) provides peer-reviewed evidence that online progress-gain estimates plus time/energy budgets can improve workflow quality–cost trade-offs on four benchmarks. Its GPU-energy boundary excludes CPU orchestration, host memory, storage and network, and its model pools are benchmark-specific.
+3. LLM-as-Scheduler (ACL 2026) shows a lightweight gate plus conditional LLM scheduler can reduce unnecessary workflow stages. Cross-domain gate calibration and transfer remain open.
+4. GoodServe (arXiv preprint) shows global deadline-goodput routing can outperform greedy instance selection on a four-GPU heterogeneous testbed; its 512-instance result is simulation, not a 512-GPU deployment.
+5. Duru (arXiv preprint) shows token/request-level fairness is insufficient for stateful agentic sessions. Root-task normalized slowdown and cross-layer fairness can reduce p99 starvation, but prefill/decode interference and cache pressure remain.
+6. Latency-Aware Orchestration and queueing-model work show physical model activation, memory, KV/cache, prefill/decode and queue state materially affect end-to-end workflow time.
+7. Equal compute per organ is not the right default. Use declared service classes and root-task entitlements; all child organs share the root budget. Spawning subagents must not multiply a task's global resource entitlement.
+8. Tokens are not a complete resource metric. Measure GPU/CPU time, memory/KV, model loading, network bytes, energy, dollars, tools, verifier calls, and the boundaries of what was not measured.
+9. Deadline infeasibility should trigger a declared choice among defer, safe partial/read-only, lower-cost fallback or abstention; do not silently weaken evidence or authorization to improve goodput.
+10. A progress predictor is a scheduling signal, not a correctness oracle. External verification and deterministic resource/authorization enforcement remain separate.
+11. The next decisive test is a four-to-six-organ simulator/testbed with concurrent root tasks, variable child fan-out, bursty arrivals, long contexts, heterogeneous model instances and full resource-vector accounting.
+12. The layered RAOP is a proposed architecture; no evidence yet establishes that it beats a strong single model, MoE, static router or conventional serving stack for persistent heterogeneous organs.
+
+### New unresolved questions
+1. Can task-progress routing and global fairness/admission be jointly optimized without creating a central scheduler bottleneck?
+2. What weighted entitlement should each root task receive, and how should critical safety/control organs be reserved?
+3. Can root-task fairness prevent starvation without encouraging agents to misreport work, cost, progress or urgency?
+4. How should the scheduler handle remote API providers whose internal queues, energy and model residency are not observable?
+5. What safe partial-completion policy preserves useful work when a full deadline is infeasible?
+6. Can a queueing model remain calibrated under correlated bursts, long-tailed workflow lengths, cache migration and organ failures?
+7. Does RAOP improve the full quality–cost–latency–resilience frontier over single-model, MoE, best-of-K and static-routing baselines?
+
+### Architecture decision
+Prefer a layered Resource-Aware Orchestration Plane with progress-guided task routing, root-task weighted fairness/admission, physical placement, runtime feedback and a deterministic resource ledger integrated with the Pass 43 control plane. Treat fairness as anti-starvation under declared service classes, not equal resource allocation. Keep hard safety, authorization, privacy and resource caps outside LLM-generated scores.
