@@ -245,3 +245,23 @@ Artifacts:
 - sources/pass41_source_ledger.md
 - literature_map/pass41_runtime_resilience.md
 - architecture/pass41_fault_aware_recovery_control_plane.md
+
+
+## Pass 45 — 2026-11-30: resource-aware orchestration
+
+New evidence: ProgRouter (Findings EMNLP 2026), LLM-as-Scheduler (ACL 2026), Duru (arXiv preprint), GoodServe (arXiv preprint), Latency-Aware Orchestration (arXiv preprint), and an approximate queueing model for SLO-driven autoscaling (arXiv preprint).
+
+The central conclusion is that resource governance has three coupled but distinct loops: task-progress routing, global admission/fairness, and physical placement/runtime scheduling. Progress-aware routing can reduce unnecessary workflow stages; deadline-aware placement can reserve stronger instances for tasks that need them; root-task slowdown can expose starvation that token-level fairness misses. None of these results establishes a scheduler for persistent, independently trained multimodal organs.
+
+The proposed Resource-Aware Orchestration Plane (RAOP) combines a progress router, root-task admission/fairness controller, physical placement scheduler, runtime feedback controller, and deterministic resource ledger. Child organs consume the root task's entitlement rather than multiplying it. Fairness is a starvation guard under declared service classes, not equal compute for every organ. Full resource accounting includes GPU/CPU time, KV/RAM, model loading, network, energy, tools and verification—not tokens alone.
+
+Artifacts:
+- research/automation_pass45_2026-11-30.md
+- research/claim_evidence_matrix_pass45_addendum.md
+- research/contradictions_open_problems_pass45.md
+- mathematics/pass45_resource_allocation_and_fairness.md
+- experiments/pass45_resource_scheduling_backlog.md
+- falsification/pass45_resource_governance.md
+- sources/pass45_source_ledger.md
+- literature_map/pass45_resource_aware_orchestration.md
+- architecture/pass45_resource_aware_orchestration_plane.md
