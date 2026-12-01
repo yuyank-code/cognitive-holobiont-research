@@ -1,6 +1,6 @@
 # Master Research Index
 
-Latest committed pass: **Pass 45 — 2026-11-30**. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
+Latest committed pass: **Pass 46 — 2026-12-01**. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
 
 ## Current synthesis — Pass 42
 
@@ -171,3 +171,19 @@ Evidence remains bounded: ProgRouter and LAS use benchmark-specific workflows/mo
 - sources/pass45_source_ledger.md
 - literature_map/pass45_resource_aware_orchestration.md
 - architecture/pass45_resource_aware_orchestration_plane.md
+
+
+## Pass 46 — 2026-12-01: epistemic memory governance
+
+The Hippocampus must distinguish provenance, temporal validity, admissibility, and epistemic status; causal use is a separate empirical property. Peer-reviewed MemGov evidence supports deterministic repair of unsafe retrieved memory sets in bounded evaluations; UMA supports proactive learned memory maintenance. PACMI supports typed dependency-aware invalidation but uses a fixed small benchmark with supplied topology. Production fleet-memory work exposes direct-ID authorization and deduplication/contradiction pipeline bugs. Counterfactual provenance work shows that citations can agree with answers produced from parametric memory. The proposed Epistemic Memory Fabric uses append-only source evidence, versioned claim/dependency graphs, hard scope checks before prompt exposure, historical preservation, deterministic constraints, and unresolved/obstruction states. These memory controls may benefit a single model too; federation advantage remains unproven.
+
+Pass 46 artifacts:
+- research/automation_pass46_2026-12-01.md
+- research/claim_evidence_matrix_pass46_addendum.md
+- research/contradictions_open_problems_pass46.md
+- mathematics/pass46_epistemic_memory_governance.md
+- experiments/pass46_memory_governance_backlog.md
+- falsification/pass46_memory_provenance_and_admissibility.md
+- sources/pass46_source_ledger.md
+- literature_map/pass46_governed_distributed_memory.md
+- architecture/pass46_epistemic_memory_fabric.md

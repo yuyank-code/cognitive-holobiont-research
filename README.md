@@ -265,3 +265,19 @@ Artifacts:
 - sources/pass45_source_ledger.md
 - literature_map/pass45_resource_aware_orchestration.md
 - architecture/pass45_resource_aware_orchestration_plane.md
+
+
+## Latest research update — Pass 46 (2026-12-01)
+
+Pass 46 investigates epistemic memory governance for the distributed Hippocampus: provenance, temporal validity, access admissibility, contradiction handling, and causal evidence use. New peer-reviewed work on MemGov and UMA, plus preprints on PACMI, governed fleet memory, retrieval admissibility, and citation misattribution, support separating memory formation from deterministic governance. The current proposal is the Epistemic Memory Fabric: append-only source evidence, a versioned claim/dependency graph, hard scope checks before prompt exposure, historical preservation, constraint repair, and explicit unresolved states. A citation is not proof that a source caused an answer. The Holobiont-specific benefit remains unproven until the same governed memory substrate is compared across single-model, MoE, ensemble, and heterogeneous-federation baselines.
+
+Pass 46 artifacts:
+- research/automation_pass46_2026-12-01.md
+- research/claim_evidence_matrix_pass46_addendum.md
+- research/contradictions_open_problems_pass46.md
+- mathematics/pass46_epistemic_memory_governance.md
+- experiments/pass46_memory_governance_backlog.md
+- falsification/pass46_memory_provenance_and_admissibility.md
+- sources/pass46_source_ledger.md
+- literature_map/pass46_governed_distributed_memory.md
+- architecture/pass46_epistemic_memory_fabric.md

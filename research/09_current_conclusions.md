@@ -1,4 +1,4 @@
-# Current Conclusions — updated 2026-11-30 (baseline established 2026-09-11)
+# Current Conclusions — updated 2026-12-01 (baseline established 2026-09-11)
 
 ## High-confidence conclusions
 
@@ -266,3 +266,28 @@ Prefer a Replicated Constitutional Control Plane with replaceable task-local coo
 
 ### Architecture decision
 Prefer a layered Resource-Aware Orchestration Plane with progress-guided task routing, root-task weighted fairness/admission, physical placement, runtime feedback and a deterministic resource ledger integrated with the Pass 43 control plane. Treat fairness as anti-starvation under declared service classes, not equal resource allocation. Keep hard safety, authorization, privacy and resource caps outside LLM-generated scores.
+
+
+## Pass 46 update — epistemic memory governance (2026-12-01)
+
+1. Memory provenance, temporal validity, admissibility, and epistemic status are orthogonal dimensions; causal use must be measured through interventions rather than inferred from citations.
+2. Retrieval relevance does not guarantee that a memory is authorized, current, or mutually consistent with the rest of the retrieved set.
+3. Historical facts should be superseded for current-state retrieval without being erased from historical retrieval.
+4. Deterministic pairwise constraints and obstruction certificates have peer-reviewed bounded support (MemGov, AACL-IJCNLP 2026); they should be compared at matched required-evidence recall and full cost.
+5. Proactive learned memory maintenance has peer-reviewed support (UMA, EMNLP 2026), but learned curation does not replace deterministic authorization and revocation.
+6. Dependency-aware cascading invalidation is promising (PACMI preprint), but automatic graph discovery and real-world scale remain unproven.
+7. Every memory access path must enforce scope: vector search, direct-ID reads, caches, summaries, exports, and latent payloads. A production case exposed an asymmetric direct-ID scope bug.
+8. Deduplication must not suppress contradiction handling; near-identical claims can be mutually exclusive updates.
+9. Citations and provenance logs do not prove causal reliance. Counterfactual substitution studies find parametric-memory claims paired with supportive citations; tested NLI verification was ineffective.
+10. Correct memory records do not by themselves prove that task actions and handoffs complied with their contracts.
+11. Derived memories must preserve claim-level ancestry and must not silently broaden source permissions.
+12. Memory governance is not itself evidence for Holobiont superiority: the same substrate must be evaluated with single-model, MoE, ensemble, and heterogeneous-federation baselines.
+
+### New unresolved questions
+
+- Can provenance and access scope survive repeated summarization, model replacement, and latent communication?
+- Can automatic dependency graphs remain precise under long-horizon updates and noisy evidence?
+- How should source reliability be calibrated without a universal trust score?
+- Can revocation reach every cache, vector index, summary, and already-exposed context within a declared bound?
+- Can causal-use attribution be made reliable enough for online control rather than post-incident analysis?
+- Does a heterogeneous federation gain anything beyond a single model when both receive the same governed memory and evidence?
