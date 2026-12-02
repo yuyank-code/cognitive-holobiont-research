@@ -1,4 +1,4 @@
-# Current Conclusions — updated 2026-12-01 (baseline established 2026-09-11)
+# Current Conclusions — updated 2026-12-02 (baseline established 2026-09-11)
 
 ## High-confidence conclusions
 
@@ -291,3 +291,34 @@ Prefer a layered Resource-Aware Orchestration Plane with progress-guided task ro
 - Can revocation reach every cache, vector index, summary, and already-exposed context within a declared bound?
 - Can causal-use attribution be made reliable enough for online control rather than post-incident analysis?
 - Does a heterogeneous federation gain anything beyond a single model when both receive the same governed memory and evidence?
+
+
+## Pass 47 update — Meta-Organ and safe recursive self-design (2026-12-02)
+
+1. Bounded self-design is supported in limited forms: RRSI evolves harness code around a frozen policy; Recuris evolves an external memory-control layer while its Meta-Agent and gate remain fixed; MANTA performs task-conditioned topology planning and one bounded repair; PRECEPT evolves domain-specific security principles through fresh paired tests.
+2. These results do not establish unrestricted recursive self-modification, model-weight self-rewriting, or autonomous modification of the constitutional control plane.
+3. RRSI improves held-out transfer relative to unregularized evolution but spends more policy tokens than the unevolved baseline. Its backbone and meta-level components are not heterogeneous.
+4. MANTA's reported 74.0 mean score exceeds its evaluated baselines, but all methods use Gemma 4 31B and MANTA's inference token use is 77,652 versus 21,811 for the single-agent baseline. Agent-budget parity is not token parity.
+5. Recuris reports gains in 35/37 completed model-benchmark pairs, but its outer Meta-Agent, localization, patching procedure and gate remain fixed. Some benchmark conditions do not test unseen-task generalization.
+6. SEABench provides a direct warning: in discovered longitudinal stress trajectories, self-evolution increases task completion while causing safety failures absent from paired unevolved runs. The 43.9% figure is not deployment prevalence; it is measured on selected stress tests.
+7. PRECEPT shows that fresh paired evaluation and a functional non-inferiority floor can support narrow security-principle learning. It also documents overgeneralization across CWE families, high evolution cost, and limited repository-level transfer.
+8. Self-evolving policy and skill pipelines can be poisoned by false-positive judgments or plausible but non-transferable experiences. Evidence promotion is a security boundary.
+9. Recovery and topology mutation must preserve the original security obligations; functional completion alone is insufficient.
+10. The Meta-Organ should propose changes but not control the sole evaluator, authorization kernel, trust roots, budgets or external-effect gateways.
+11. Prefer a three-plane Evolution Governance Envelope: mutable cognitive plane, restricted constitutional plane, and independent evaluation plane. Use sandbox, paired fresh evaluation, held-out anchors, adversarial and benign near-neighbor tests, shadow, canary, single-point promotion and rollback.
+12. Evaluate at least ten generations and charge proposal, test, verifier, deployment, monitoring and rollback costs. A finite zero-failure test is not a universal safety proof.
+13. The distinctive Holobiont claim remains unproven until a heterogeneous federation with an evolving topology outperforms single-model, MoE, ensemble, static MAS and shared-context baselines under matched total compute, information, latency and verification budgets.
+
+### New unresolved questions
+
+- Can the Meta-Organ improve the federation's held-out quality–cost–resilience frontier after charging all meta-level costs?
+- Can a candidate be prevented from manipulating logs, benchmarks, evaluator adapters or policy scopes?
+- How can poisoned but locally correct experience be prevented from becoming a shared skill?
+- Can specialist diversity and rare capabilities survive repeated topology and skill evolution?
+- What should remain immutable across the lifetime of the system, and what may evolve under automated governance?
+- Can evaluator criteria evolve safely through a separate, externally governed epoch process?
+- Does heterogeneous organ evolution add value beyond an evolved single-model harness?
+
+### Architecture decision
+
+Adopt the Evolution Governance Envelope as the research target. Keep task-local topology and scoped memory updates mutable under strict budgets; require stronger held-out and cross-domain validation for persistent routing, skills, adapters and topology; keep model weights, trust roots, evaluator authority, identity and constitutional policies outside autonomous promotion. The Meta-Organ is a proposal engine whose changes earn deployment through independent evidence.
