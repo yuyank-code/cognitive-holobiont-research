@@ -187,3 +187,23 @@ Pass 46 artifacts:
 - sources/pass46_source_ledger.md
 - literature_map/pass46_governed_distributed_memory.md
 - architecture/pass46_epistemic_memory_fabric.md
+
+
+## Current synthesis — Pass 47
+
+The Meta-Organ is now scoped as a bounded proposal engine, not a root administrator. New preprints support harness evolution (RRSI), localized memory-control evolution (Recuris), task-time topology repair (MANTA), and domain-specific security-principle learning (PRECEPT). These mechanisms operate around frozen models or fixed outer improvement procedures; they do not demonstrate autonomous modification of heterogeneous specialist weights or the constitutional control plane.
+
+The most important correction is that capability improvement and safety preservation are separate objectives. SEABench finds self-evolution-attributed downstream safety failures in discovered stress trajectories despite higher task completion. Policy-poisoning and PoisonedEvolution studies show that false-positive or adversarial experiences can become durable over-broad rules or skills. MANTA's agent-budget parity is not token parity; RRSI costs more than the unevolved baseline; and Recuris keeps its Meta-Agent and validation gate fixed.
+
+The proposed Evolution Governance Envelope separates a mutable cognitive plane, a restricted constitutional plane, and an independent evaluation plane. Every change is versioned, scoped, budgeted, sandboxed, independently tested, shadowed, canaried, and promoted through a single authority transition. Evaluator roots, permissions, trust roots, safety invariants and external-effect gateways are not self-promotable.
+
+Pass 47 artifacts:
+- research/automation_pass47_2026-12-02.md
+- research/claim_evidence_matrix_pass47_addendum.md
+- research/contradictions_open_problems_pass47.md
+- mathematics/pass47_safe_self_modification_and_evolution.md
+- experiments/pass47_meta_organ_falsification_backlog.md
+- falsification/pass47_safe_recursive_self_design.md
+- sources/pass47_source_ledger.md
+- literature_map/pass47_recursive_self_modification.md
+- architecture/pass47_evolution_governance_envelope.md
