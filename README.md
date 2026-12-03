@@ -279,3 +279,10 @@ Pass 46 artifacts:
 - sources/pass46_source_ledger.md
 - literature_map/pass46_governed_distributed_memory.md
 - architecture/pass46_epistemic_memory_fabric.md
+
+
+## Latest research update — Pass 48 (2026-12-03)
+
+Pass 48 tests the project's defining claim: whether persistent heterogeneous specialist organs create causal collective advantage beyond strong single-model, MoE, ensemble and conventional MAS baselines. New peer-reviewed evidence from Nature Machine Intelligence (Kim et al., 24 July 2026) finds coordination effects are task-dependent under matched per-system compute: strong gains on decomposable finance tasks but severe degradation on sequential planning and slight regressions on tested SWE-bench configurations. Its ~45% baseline-capability selection rule is a within-domain heuristic, not a universal law. Additional evidence: EvoAgentBench (Findings EMNLP 2026) finds curated procedural abilities transfer while automatic extraction/routing remains inconsistent; AgentWorld and MASBench provide long-horizon and partial-observation evaluation; DPBench highlights simultaneous coordination deadlocks; Worse Together identifies multi-user shared-resource and principal-conflict failures.
+
+The research target is now **task-conditioned federation admission**: use multiple organs only when private evidence, genuine parallelism, modality specialization, independent verification or fault isolation creates measurable marginal utility. The decisive test requires ownership swaps, organ ablations, receiver self-substitution, union-of-evidence single-model controls, best-of-K, MoE, shared-backbone adapters, static MAS and adaptive federation under multi-dimensional resource parity. See the Pass 48 report and experiment specification.
