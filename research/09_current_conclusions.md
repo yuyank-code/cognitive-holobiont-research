@@ -1,4 +1,4 @@
-# Current Conclusions — updated 2026-12-02 (baseline established 2026-09-11)
+# Current Conclusions — updated 2026-12-03 (baseline established 2026-09-11)
 
 ## High-confidence conclusions
 
@@ -322,3 +322,27 @@ Prefer a layered Resource-Aware Orchestration Plane with progress-guided task ro
 ### Architecture decision
 
 Adopt the Evolution Governance Envelope as the research target. Keep task-local topology and scoped memory updates mutable under strict budgets; require stronger held-out and cross-domain validation for persistent routing, skills, adapters and topology; keep model weights, trust roots, evaluator authority, identity and constitutional policies outside autonomous promotion. The Meta-Organ is a proposal engine whose changes earn deployment through independent evidence.
+
+
+## Pass 48 update — 2026-12-03: collective advantage and federation admission
+
+1. Peer-reviewed matched-compute evidence now strongly rejects universal MAS superiority. Kim et al. (Nature Machine Intelligence 2026) find large positive gains on some decomposable tasks and severe losses on sequential planning; coordination overhead can consume substantial reasoning capacity.
+2. The ~45% baseline-capability saturation rule is a within-domain selection heuristic, not a universal threshold. Its underlying interaction does not survive cluster-robust correction, and cross-domain absolute prediction is weak.
+3. Worse Together shows multi-user peer agents can underperform a coordinator when users have conflicting goals and share scarce resources. Treat principal conflict as distinct from common-goal collaboration.
+4. AgentWorld introduces long-horizon action-contribution measurement; reported CCE 0.320 suggests much team activity may not contribute. The action-dependency graph is itself an uncertain measurement layer and needs independent validation.
+5. MASBench provides partial-observability tasks and mechanism-level tests for protocol, memory and routing. It supports selective structured communication in bounded settings, not a universal federation advantage.
+6. EvoAgentBench (peer-reviewed Findings EMNLP 2026) supports curated procedural ability transfer; automatic extraction/routing remains inconsistent. The benchmark provides training-side ability support, so open-ended capability discovery is not established.
+7. DPBench reinforces that simultaneous resource contention cannot be solved by free-form LLM communication alone; deterministic arbitration/leases remain necessary.
+8. Introduce a Federation Admission Test. Default to the simplest sufficient architecture and activate multiple organs only when complementary private evidence, true parallelism, modality specialization, independent verification or fault isolation yields positive marginal verified utility after full cost and risk.
+9. The decisive causal test requires organ ablations, evidence ownership swaps, union-of-evidence single-model controls, receiver self-substitution, best-of-K, MoE, shared-backbone adapters, static MAS and adaptive federation.
+10. Resource parity must include compute, tokens, latency, peak memory/KV, communication bytes, tool/data access, information visibility, retries and verifier calls. Report Pareto frontiers rather than a single token ceiling.
+11. Causal synergy must be externally verified and survive matched-compute, matched-information and independent-verifier controls. More messages, agent count, consensus or LLM-judge preference do not count as proof.
+12. No current evidence establishes persistent heterogeneous-organ superiority, general collective cognition, AGI, consciousness, full regeneration or immortality.
+
+### New unresolved questions
+- Can persistent independent specialists outperform a single model with the union of evidence and equal compute?
+- Which measurable task properties predict positive federation marginal value out of domain?
+- Can causal contribution graphs be grounded in deterministic state changes rather than LLM-inferred edges?
+- Does adaptive federation admission improve the full quality–cost–latency–resilience frontier?
+- Can long-horizon role, memory and plan continuity survive 50+ rounds, model replacement and faults?
+- Does the federation's resilience advantage persist after charging replication, verification and recovery costs?
