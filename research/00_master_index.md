@@ -1,6 +1,6 @@
 # Master Research Index
 
-Latest committed pass: **Pass 46 — 2026-12-01**. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
+Latest research pass: **Pass 48 — 2026-12-03**. Pass 47 is on the open research PR branch; Pass 48 extends that review branch. The originating Treatise/PDF remains the hypothesis/specification source, not established science.. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
 
 ## Current synthesis — Pass 42
 
@@ -207,3 +207,25 @@ Pass 47 artifacts:
 - sources/pass47_source_ledger.md
 - literature_map/pass47_recursive_self_modification.md
 - architecture/pass47_evolution_governance_envelope.md
+
+
+## Pass 48 — 2026-12-03: causal federation advantage
+
+New evidence: Kim et al., Nature Machine Intelligence 2026 (260 matched-compute configurations across six benchmarks); Worse Together (multi-user shared-resource coordination); AgentWorld (long-horizon black-box collaboration and CCE); MASBench (partial observability, protocol/memory/routing); EvoAgentBench (procedural ability transfer); DPBench (simultaneous resource contention).
+
+The central conclusion is that collaboration is conditional, not monotonic in agent count. Task decomposability, baseline model capability, private evidence, sequential dependence, principal structure and coordination overhead determine whether a federation helps. The Nature study reports strong positive results in some decomposable tasks and large negative results in sequential planning; its ~45% baseline threshold is a useful within-domain selection heuristic, not a universal law. Worse Together shows per-user peer teams can underperform one coordinator when principals compete over shared resources. AgentWorld's CCE is a promising diagnostic but depends on action-causality graph quality. EvoAgentBench supports curated procedural transfer while current automatic extraction/routing remains inconsistent.
+
+Architecture decision: introduce a Federation Admission Test. The default should be the simplest sufficient architecture; activate a federation only when complementary private evidence, real parallelism, distinct modality expertise, independent verification or fault isolation has a measurable marginal benefit. Shared-resource concurrency requires deterministic arbitration, not LLM consensus.
+
+The decisive experiment must compare strong single model with union-of-evidence, best-of-K, MoE, shared-backbone adapters, heterogeneous ensemble, centralized workflow, blackboard, static MAS and adaptive federation. Use randomized evidence ownership, organ ablation, receiver self-generation and message derangement controls. Match total compute, information access, latency, memory, communication, tools and verifier budget; report Pareto frontiers.
+
+Pass 48 artifacts:
+- research/automation_pass48_2026-12-03.md
+- research/claim_evidence_matrix_pass48_addendum.md
+- research/contradictions_open_problems_pass48.md
+- mathematics/pass48_collective_marginal_value_and_synergy.md
+- experiments/pass48_decisive_federation_experiment.md
+- falsification/pass48_federation_advantage.md
+- sources/pass48_source_ledger.md
+- literature_map/pass48_collective_advantage.md
+- architecture/pass48_federation_admission_and_causal_evaluation.md
