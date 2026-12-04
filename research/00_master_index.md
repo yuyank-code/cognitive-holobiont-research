@@ -229,3 +229,9 @@ Pass 48 artifacts:
 - sources/pass48_source_ledger.md
 - literature_map/pass48_collective_advantage.md
 - architecture/pass48_federation_admission_and_causal_evaluation.md
+
+
+
+## Pass 49 — 2026-12-04: preregistered federation-advantage experiment
+
+Pass 49 adds the preregistered protocol, causal estimands, power-analysis requirements, source ledger, contradictions log, falsification criteria and experiment-control/admission architecture. The key methodological refinement is to randomize evidence ownership independently of organ identity and compare against union-of-evidence single-model, best-of-K, MoE, adapters, ensemble and conventional MAS under multidimensional resource parity. CCE/action-dependency metrics remain secondary until causal edges are validated by intervention or environment ground truth.
