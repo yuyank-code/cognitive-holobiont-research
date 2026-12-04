@@ -346,3 +346,18 @@ Adopt the Evolution Governance Envelope as the research target. Keep task-local 
 - Does adaptive federation admission improve the full quality–cost–latency–resilience frontier?
 - Can long-horizon role, memory and plan continuity survive 50+ rounds, model replacement and faults?
 - Does the federation's resilience advantage persist after charging replication, verification and recovery costs?
+
+
+
+## Pass 49 update — 2026-12-04: causal attribution and preregistration
+
+1. BenchAgent (arXiv:2606.05670) adds a protocol-aligned, ten-benchmark comparison: one MAS workflow improves pooled accuracy while five others trail the single-agent reference; targeted benchmark gains can cost more tokens. This is preprint evidence with three runs, one backbone family and incomplete total-resource accounting.
+2. ICML 2026 controlled ablations (>4,000 experiments) find iterative feedback often contributes more than architectural complexity and multi-agent coordination can hurt as often as help in ML-engineering tasks.
+3. MASTraceBench reports that interaction often lifts weaker proposals but can regress the strongest initial proposal. Preserve and score claims/proposals before synthesis; do not assume whole-answer debate improves quality.
+4. AgentCollabBench's accessible NeurIPS 2026 listing reports topology-related process effects, but its summary is model-written; treat numerical claims as provisional until primary paper/artifact review.
+5. The federation experiment must cross organ identity with evidence ownership, use receiver union-of-evidence and self-generation controls, compare best-of-K/MoE/adapters/ensemble/centralized and static MAS, and account for total compute, memory, network, latency, tools and verifier costs.
+6. CCE and inferred action-dependency graphs are secondary diagnostics until edges are validated with environment interventions or blinded adjudication.
+7. Confirmatory power must be based on independent task families with clustered uncertainty, not raw repeated calls. If task-family count is insufficient, label the study exploratory.
+8. Federation admission should select the simplest sufficient architecture when complementary evidence, genuine parallelism, modality specialization, independent verification or fault-isolation value is absent or uncertain.
+
+Unresolved: whether persistent independently trained heterogeneous organs create unique collective capability or resilience after all stronger simple baselines receive comparable evidence and total resources.
