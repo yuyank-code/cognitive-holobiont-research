@@ -292,3 +292,10 @@ The research target is now **task-conditioned federation admission**: use multip
 ## Research update — Pass 49 (2026-12-04)
 
 Pass 49 converts the federation-advantage claim into a preregistered evaluation protocol. New evidence from BenchAgent (arXiv:2606.05670), ICML 2026 component ablations, MASTraceBench and AgentCollabBench reinforces that multi-agent gains are task-dependent; iterative feedback and proposal preservation can matter more than agent count, while interaction may regress strong initial proposals. The protocol crosses organ identity with evidence ownership, includes union-of-evidence single-model, best-of-K, MoE, adapter, ensemble and static MAS controls, and treats resource parity as a vector including compute, memory, communication, latency, tools and verification. See Pass 49 report and preregistered experiment specification.
+
+
+## Research update — Pass 50 (2026-12-05)
+
+Pass 50 revisits the Treatise's connective tissue. Peer-reviewed ACL/EMNLP/Findings work now demonstrates bounded latent sender–receiver communication (Interlat), cross-agent latent compression (LatCom), KV-cache semantic compression (CondenseFlow), and information-constrained latent privacy (ICLC). A separate ICML 2025 result warns that functional alignment/model stitching can succeed even when representations encode very different information. A heterogeneous dense-KV preprint and cross-architecture steering preprint extend feasibility but remain limited in model-family coverage and do not prove episode-specific evidence transfer.
+
+The conclusion is **selective latent communication is feasible; a universal shared latent language is not established**. Latent payloads are not private merely because they are opaque. The proposed Selective Auditable Latent Fabric uses pair-/task-specific bridges, typed provenance/control envelopes, receiver-utility and counterfactual tests, privacy budgets over multi-round transcripts, revocation lineage, and fail-closed typed/text fallback. See Pass 50 report, source ledger, experiment backlog and architecture note.
