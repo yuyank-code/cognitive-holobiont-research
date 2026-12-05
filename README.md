@@ -71,22 +71,20 @@ The originating document, The_Cognitive_Holobiont_Treatise.pdf, is the project's
 
 ## Latest research pass
 
-**Pass 44 — 2026-11-29** investigates operational continuity across model, harness, memory, host, and organ replacement. It separates lineage continuity from behavioral fidelity, evidence/memory portability, external-effect continuity, and service continuity.
+**Pass 47 — 2026-12-02** investigates the Meta-Organ: bounded recursive self-modification, topology evolution, and endogenous misalignment. New preprints provide evidence for harness-level evolution (RRSI), localized memory evolution (Recuris), and bounded task-time topology repair (MANTA). However, the same literature exposes safety regression and poisoning risks: SEABench finds capability gains alongside self-evolution-attributed safety failures in discovered stress trajectories; PRECEPT shows both transferable security-principle learning and over-generalization; self-evolving defenses can learn over-broad policies; and trajectory-to-skill pipelines can promote poisoned experience. ARGUS shows that recovery must preserve original security obligations.
 
-New evidence includes Runtime-Independent Persistent Agents (arXiv preprint + Enoch reference implementation), Towards Identity-Preserving LLM Agents under Model Transition (5,760-run preprint), Does Your Agent's Memory Survive a Model Upgrade? (48-history preprint under review), LIMBO exactly-once tool-effect evaluation (25,930-episode Microsoft Research/arXiv preprint), State-Transfer Auditing (240 controlled fault-injection trajectories), Harness Continual Learning, and ESAA-Conversational event-sourced handoff.
-
-The central conclusion is that **a stable memory/identity file does not guarantee stable behavior**. Model swaps can produce action-level drift even when persona, memory and rules are identical; harness updates can cause forgetting while model weights remain frozen; summaries and embeddings can be model/version-coupled; and tool timeouts can hide already-committed external effects. The proposed Continuity-Bearing Substrate separates identity/memory/body lineage from replaceable execution bindings. A Migration Gate quiesces, fences, checkpoints, validates, rebinds, rehydrates, runs action-level conformance, promotes once, reconciles effects with destination idempotency, and resumes. Raw events remain recoverable evidence; summaries and vector indexes are versioned projections.
+The central conclusion is that **bounded self-design is feasible, unrestricted self-modification is not established**. The proposed Evolution Governance Envelope separates a mutable cognitive plane from a restricted constitutional plane and an independent evaluation plane. The Meta-Organ proposes versioned changes; deterministic controls and independent evaluators validate them; deployment proceeds through sandbox, shadow, canary and single-point promotion with rollback. The candidate must not modify the only evaluator or authority that decides whether it is safe.
 
 Artifacts:
-- research/automation_pass44_2026-11-29.md
-- research/claim_evidence_matrix_pass44_addendum.md
-- research/contradictions_open_problems_pass44.md
-- mathematics/pass44_operational_continuity_and_behavioral_fidelity.md
-- experiments/pass44_migration_continuity_backlog.md
-- falsification/pass44_continuity_and_migration.md
-- sources/pass44_source_ledger.md
-- literature_map/pass44_agent_continuity.md
-- architecture/pass44_continuity_bearing_substrate.md
+- research/automation_pass47_2026-12-02.md
+- research/claim_evidence_matrix_pass47_addendum.md
+- research/contradictions_open_problems_pass47.md
+- mathematics/pass47_safe_self_modification_and_evolution.md
+- experiments/pass47_meta_organ_falsification_backlog.md
+- falsification/pass47_safe_recursive_self_design.md
+- sources/pass47_source_ledger.md
+- literature_map/pass47_recursive_self_modification.md
+- architecture/pass47_evolution_governance_envelope.md
 
 ## Earlier research passes
 
@@ -281,3 +279,23 @@ Pass 46 artifacts:
 - sources/pass46_source_ledger.md
 - literature_map/pass46_governed_distributed_memory.md
 - architecture/pass46_epistemic_memory_fabric.md
+
+
+## Latest research update — Pass 48 (2026-12-03)
+
+Pass 48 tests the project's defining claim: whether persistent heterogeneous specialist organs create causal collective advantage beyond strong single-model, MoE, ensemble and conventional MAS baselines. New peer-reviewed evidence from Nature Machine Intelligence (Kim et al., 24 July 2026) finds coordination effects are task-dependent under matched per-system compute: strong gains on decomposable finance tasks but severe degradation on sequential planning and slight regressions on tested SWE-bench configurations. Its ~45% baseline-capability selection rule is a within-domain heuristic, not a universal law. Additional evidence: EvoAgentBench (Findings EMNLP 2026) finds curated procedural abilities transfer while automatic extraction/routing remains inconsistent; AgentWorld and MASBench provide long-horizon and partial-observation evaluation; DPBench highlights simultaneous coordination deadlocks; Worse Together identifies multi-user shared-resource and principal-conflict failures.
+
+The research target is now **task-conditioned federation admission**: use multiple organs only when private evidence, genuine parallelism, modality specialization, independent verification or fault isolation creates measurable marginal utility. The decisive test requires ownership swaps, organ ablations, receiver self-substitution, union-of-evidence single-model controls, best-of-K, MoE, shared-backbone adapters, static MAS and adaptive federation under multi-dimensional resource parity. See the Pass 48 report and experiment specification.
+
+
+
+## Research update — Pass 49 (2026-12-04)
+
+Pass 49 converts the federation-advantage claim into a preregistered evaluation protocol. New evidence from BenchAgent (arXiv:2606.05670), ICML 2026 component ablations, MASTraceBench and AgentCollabBench reinforces that multi-agent gains are task-dependent; iterative feedback and proposal preservation can matter more than agent count, while interaction may regress strong initial proposals. The protocol crosses organ identity with evidence ownership, includes union-of-evidence single-model, best-of-K, MoE, adapter, ensemble and static MAS controls, and treats resource parity as a vector including compute, memory, communication, latency, tools and verification. See Pass 49 report and preregistered experiment specification.
+
+
+## Research update — Pass 50 (2026-12-05)
+
+Pass 50 revisits the Treatise's connective tissue. Peer-reviewed ACL/EMNLP/Findings work now demonstrates bounded latent sender–receiver communication (Interlat), cross-agent latent compression (LatCom), KV-cache semantic compression (CondenseFlow), and information-constrained latent privacy (ICLC). A separate ICML 2025 result warns that functional alignment/model stitching can succeed even when representations encode very different information. A heterogeneous dense-KV preprint and cross-architecture steering preprint extend feasibility but remain limited in model-family coverage and do not prove episode-specific evidence transfer.
+
+The conclusion is **selective latent communication is feasible; a universal shared latent language is not established**. Latent payloads are not private merely because they are opaque. The proposed Selective Auditable Latent Fabric uses pair-/task-specific bridges, typed provenance/control envelopes, receiver-utility and counterfactual tests, privacy budgets over multi-round transcripts, revocation lineage, and fail-closed typed/text fallback. See Pass 50 report, source ledger, experiment backlog and architecture note.

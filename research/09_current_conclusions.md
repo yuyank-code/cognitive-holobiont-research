@@ -1,4 +1,4 @@
-# Current Conclusions — updated 2026-12-01 (baseline established 2026-09-11)
+# Current Conclusions — updated 2026-12-03 (baseline established 2026-09-11)
 
 ## High-confidence conclusions
 
@@ -291,3 +291,87 @@ Prefer a layered Resource-Aware Orchestration Plane with progress-guided task ro
 - Can revocation reach every cache, vector index, summary, and already-exposed context within a declared bound?
 - Can causal-use attribution be made reliable enough for online control rather than post-incident analysis?
 - Does a heterogeneous federation gain anything beyond a single model when both receive the same governed memory and evidence?
+
+
+## Pass 47 update — Meta-Organ and safe recursive self-design (2026-12-02)
+
+1. Bounded self-design is supported in limited forms: RRSI evolves harness code around a frozen policy; Recuris evolves an external memory-control layer while its Meta-Agent and gate remain fixed; MANTA performs task-conditioned topology planning and one bounded repair; PRECEPT evolves domain-specific security principles through fresh paired tests.
+2. These results do not establish unrestricted recursive self-modification, model-weight self-rewriting, or autonomous modification of the constitutional control plane.
+3. RRSI improves held-out transfer relative to unregularized evolution but spends more policy tokens than the unevolved baseline. Its backbone and meta-level components are not heterogeneous.
+4. MANTA's reported 74.0 mean score exceeds its evaluated baselines, but all methods use Gemma 4 31B and MANTA's inference token use is 77,652 versus 21,811 for the single-agent baseline. Agent-budget parity is not token parity.
+5. Recuris reports gains in 35/37 completed model-benchmark pairs, but its outer Meta-Agent, localization, patching procedure and gate remain fixed. Some benchmark conditions do not test unseen-task generalization.
+6. SEABench provides a direct warning: in discovered longitudinal stress trajectories, self-evolution increases task completion while causing safety failures absent from paired unevolved runs. The 43.9% figure is not deployment prevalence; it is measured on selected stress tests.
+7. PRECEPT shows that fresh paired evaluation and a functional non-inferiority floor can support narrow security-principle learning. It also documents overgeneralization across CWE families, high evolution cost, and limited repository-level transfer.
+8. Self-evolving policy and skill pipelines can be poisoned by false-positive judgments or plausible but non-transferable experiences. Evidence promotion is a security boundary.
+9. Recovery and topology mutation must preserve the original security obligations; functional completion alone is insufficient.
+10. The Meta-Organ should propose changes but not control the sole evaluator, authorization kernel, trust roots, budgets or external-effect gateways.
+11. Prefer a three-plane Evolution Governance Envelope: mutable cognitive plane, restricted constitutional plane, and independent evaluation plane. Use sandbox, paired fresh evaluation, held-out anchors, adversarial and benign near-neighbor tests, shadow, canary, single-point promotion and rollback.
+12. Evaluate at least ten generations and charge proposal, test, verifier, deployment, monitoring and rollback costs. A finite zero-failure test is not a universal safety proof.
+13. The distinctive Holobiont claim remains unproven until a heterogeneous federation with an evolving topology outperforms single-model, MoE, ensemble, static MAS and shared-context baselines under matched total compute, information, latency and verification budgets.
+
+### New unresolved questions
+
+- Can the Meta-Organ improve the federation's held-out quality–cost–resilience frontier after charging all meta-level costs?
+- Can a candidate be prevented from manipulating logs, benchmarks, evaluator adapters or policy scopes?
+- How can poisoned but locally correct experience be prevented from becoming a shared skill?
+- Can specialist diversity and rare capabilities survive repeated topology and skill evolution?
+- What should remain immutable across the lifetime of the system, and what may evolve under automated governance?
+- Can evaluator criteria evolve safely through a separate, externally governed epoch process?
+- Does heterogeneous organ evolution add value beyond an evolved single-model harness?
+
+### Architecture decision
+
+Adopt the Evolution Governance Envelope as the research target. Keep task-local topology and scoped memory updates mutable under strict budgets; require stronger held-out and cross-domain validation for persistent routing, skills, adapters and topology; keep model weights, trust roots, evaluator authority, identity and constitutional policies outside autonomous promotion. The Meta-Organ is a proposal engine whose changes earn deployment through independent evidence.
+
+
+## Pass 48 update — 2026-12-03: collective advantage and federation admission
+
+1. Peer-reviewed matched-compute evidence now strongly rejects universal MAS superiority. Kim et al. (Nature Machine Intelligence 2026) find large positive gains on some decomposable tasks and severe losses on sequential planning; coordination overhead can consume substantial reasoning capacity.
+2. The ~45% baseline-capability saturation rule is a within-domain selection heuristic, not a universal threshold. Its underlying interaction does not survive cluster-robust correction, and cross-domain absolute prediction is weak.
+3. Worse Together shows multi-user peer agents can underperform a coordinator when users have conflicting goals and share scarce resources. Treat principal conflict as distinct from common-goal collaboration.
+4. AgentWorld introduces long-horizon action-contribution measurement; reported CCE 0.320 suggests much team activity may not contribute. The action-dependency graph is itself an uncertain measurement layer and needs independent validation.
+5. MASBench provides partial-observability tasks and mechanism-level tests for protocol, memory and routing. It supports selective structured communication in bounded settings, not a universal federation advantage.
+6. EvoAgentBench (peer-reviewed Findings EMNLP 2026) supports curated procedural ability transfer; automatic extraction/routing remains inconsistent. The benchmark provides training-side ability support, so open-ended capability discovery is not established.
+7. DPBench reinforces that simultaneous resource contention cannot be solved by free-form LLM communication alone; deterministic arbitration/leases remain necessary.
+8. Introduce a Federation Admission Test. Default to the simplest sufficient architecture and activate multiple organs only when complementary private evidence, true parallelism, modality specialization, independent verification or fault isolation yields positive marginal verified utility after full cost and risk.
+9. The decisive causal test requires organ ablations, evidence ownership swaps, union-of-evidence single-model controls, receiver self-substitution, best-of-K, MoE, shared-backbone adapters, static MAS and adaptive federation.
+10. Resource parity must include compute, tokens, latency, peak memory/KV, communication bytes, tool/data access, information visibility, retries and verifier calls. Report Pareto frontiers rather than a single token ceiling.
+11. Causal synergy must be externally verified and survive matched-compute, matched-information and independent-verifier controls. More messages, agent count, consensus or LLM-judge preference do not count as proof.
+12. No current evidence establishes persistent heterogeneous-organ superiority, general collective cognition, AGI, consciousness, full regeneration or immortality.
+
+### New unresolved questions
+- Can persistent independent specialists outperform a single model with the union of evidence and equal compute?
+- Which measurable task properties predict positive federation marginal value out of domain?
+- Can causal contribution graphs be grounded in deterministic state changes rather than LLM-inferred edges?
+- Does adaptive federation admission improve the full quality–cost–latency–resilience frontier?
+- Can long-horizon role, memory and plan continuity survive 50+ rounds, model replacement and faults?
+- Does the federation's resilience advantage persist after charging replication, verification and recovery costs?
+
+
+
+## Pass 49 update — 2026-12-04: causal attribution and preregistration
+
+1. BenchAgent (arXiv:2606.05670) adds a protocol-aligned, ten-benchmark comparison: one MAS workflow improves pooled accuracy while five others trail the single-agent reference; targeted benchmark gains can cost more tokens. This is preprint evidence with three runs, one backbone family and incomplete total-resource accounting.
+2. ICML 2026 controlled ablations (>4,000 experiments) find iterative feedback often contributes more than architectural complexity and multi-agent coordination can hurt as often as help in ML-engineering tasks.
+3. MASTraceBench reports that interaction often lifts weaker proposals but can regress the strongest initial proposal. Preserve and score claims/proposals before synthesis; do not assume whole-answer debate improves quality.
+4. AgentCollabBench's accessible NeurIPS 2026 listing reports topology-related process effects, but its summary is model-written; treat numerical claims as provisional until primary paper/artifact review.
+5. The federation experiment must cross organ identity with evidence ownership, use receiver union-of-evidence and self-generation controls, compare best-of-K/MoE/adapters/ensemble/centralized and static MAS, and account for total compute, memory, network, latency, tools and verifier costs.
+6. CCE and inferred action-dependency graphs are secondary diagnostics until edges are validated with environment interventions or blinded adjudication.
+7. Confirmatory power must be based on independent task families with clustered uncertainty, not raw repeated calls. If task-family count is insufficient, label the study exploratory.
+8. Federation admission should select the simplest sufficient architecture when complementary evidence, genuine parallelism, modality specialization, independent verification or fault-isolation value is absent or uncertain.
+
+Unresolved: whether persistent independently trained heterogeneous organs create unique collective capability or resilience after all stronger simple baselines receive comparable evidence and total resources.
+
+
+## Pass 50 update — 2026-12-05: selective latent connective tissue
+
+1. Interlat (ACL 2026) supports bounded hidden-state communication across heterogeneous agents, but its core evaluation is a two-agent sender–receiver setting without tools, retrieval or multi-round debate.
+2. LatCom (EMNLP 2026) supports receiver-oriented cross-agent latent compression and redundancy removal in its evaluated Qwen-4B configurations; arbitrary cross-family transfer remains unproven.
+3. CondenseFlow (Findings ACL 2026) reports large KV-memory reduction and latency benefits from fixed-size semantic compression; independent reproduction and security testing remain needed.
+4. ICLC (EMNLP 2026) demonstrates that opaque latent payloads can leak private prompts and memory, including accumulated multi-round leakage. Latent opacity is not privacy.
+5. Dense heterogeneous KV alignment (arXiv:2606.13594) and cross-architecture steering transfer (arXiv:2608.05164) are promising preprints, but steering/representation alignment is not equivalent to episode-specific causal evidence transfer.
+6. ICML 2025 model-stitching results show functional alignment can coexist with very different source information. Similarity/stitchability must not be used as a proxy for informational equivalence.
+7. The connective tissue should be selective, pair-/task-specific and hybrid: typed metadata/provenance/scope as control plane; latent payload only when receiver necessity, counterfactual utility and privacy tests pass.
+8. Revoke latent derivatives by source lineage/version; test cache, summary and transcript propagation. On adapter mismatch, OOD, integrity failure or policy denial, fail closed to typed/text/no-transfer.
+9. The next decisive test crosses independent model families and randomized private-evidence ownership, with true/counterfactual/sham/deranged payloads, receiver self-generation, privacy red-teaming, model upgrades and total-cost accounting.
+10. No current evidence establishes a universal latent language, persistent multimodal organ communication, or Holobiont-specific collective advantage.

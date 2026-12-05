@@ -1,6 +1,6 @@
 # Master Research Index
 
-Latest committed pass: **Pass 46 — 2026-12-01**. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
+Latest research pass: **Pass 48 — 2026-12-03**. Pass 47 is on the open research PR branch; Pass 48 extends that review branch. The originating Treatise/PDF remains the hypothesis/specification source, not established science.. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
 
 ## Current synthesis — Pass 42
 
@@ -187,3 +187,69 @@ Pass 46 artifacts:
 - sources/pass46_source_ledger.md
 - literature_map/pass46_governed_distributed_memory.md
 - architecture/pass46_epistemic_memory_fabric.md
+
+
+## Current synthesis — Pass 47
+
+The Meta-Organ is now scoped as a bounded proposal engine, not a root administrator. New preprints support harness evolution (RRSI), localized memory-control evolution (Recuris), task-time topology repair (MANTA), and domain-specific security-principle learning (PRECEPT). These mechanisms operate around frozen models or fixed outer improvement procedures; they do not demonstrate autonomous modification of heterogeneous specialist weights or the constitutional control plane.
+
+The most important correction is that capability improvement and safety preservation are separate objectives. SEABench finds self-evolution-attributed downstream safety failures in discovered stress trajectories despite higher task completion. Policy-poisoning and PoisonedEvolution studies show that false-positive or adversarial experiences can become durable over-broad rules or skills. MANTA's agent-budget parity is not token parity; RRSI costs more than the unevolved baseline; and Recuris keeps its Meta-Agent and validation gate fixed.
+
+The proposed Evolution Governance Envelope separates a mutable cognitive plane, a restricted constitutional plane, and an independent evaluation plane. Every change is versioned, scoped, budgeted, sandboxed, independently tested, shadowed, canaried, and promoted through a single authority transition. Evaluator roots, permissions, trust roots, safety invariants and external-effect gateways are not self-promotable.
+
+Pass 47 artifacts:
+- research/automation_pass47_2026-12-02.md
+- research/claim_evidence_matrix_pass47_addendum.md
+- research/contradictions_open_problems_pass47.md
+- mathematics/pass47_safe_self_modification_and_evolution.md
+- experiments/pass47_meta_organ_falsification_backlog.md
+- falsification/pass47_safe_recursive_self_design.md
+- sources/pass47_source_ledger.md
+- literature_map/pass47_recursive_self_modification.md
+- architecture/pass47_evolution_governance_envelope.md
+
+
+## Pass 48 — 2026-12-03: causal federation advantage
+
+New evidence: Kim et al., Nature Machine Intelligence 2026 (260 matched-compute configurations across six benchmarks); Worse Together (multi-user shared-resource coordination); AgentWorld (long-horizon black-box collaboration and CCE); MASBench (partial observability, protocol/memory/routing); EvoAgentBench (procedural ability transfer); DPBench (simultaneous resource contention).
+
+The central conclusion is that collaboration is conditional, not monotonic in agent count. Task decomposability, baseline model capability, private evidence, sequential dependence, principal structure and coordination overhead determine whether a federation helps. The Nature study reports strong positive results in some decomposable tasks and large negative results in sequential planning; its ~45% baseline threshold is a useful within-domain selection heuristic, not a universal law. Worse Together shows per-user peer teams can underperform one coordinator when principals compete over shared resources. AgentWorld's CCE is a promising diagnostic but depends on action-causality graph quality. EvoAgentBench supports curated procedural transfer while current automatic extraction/routing remains inconsistent.
+
+Architecture decision: introduce a Federation Admission Test. The default should be the simplest sufficient architecture; activate a federation only when complementary private evidence, real parallelism, distinct modality expertise, independent verification or fault isolation has a measurable marginal benefit. Shared-resource concurrency requires deterministic arbitration, not LLM consensus.
+
+The decisive experiment must compare strong single model with union-of-evidence, best-of-K, MoE, shared-backbone adapters, heterogeneous ensemble, centralized workflow, blackboard, static MAS and adaptive federation. Use randomized evidence ownership, organ ablation, receiver self-generation and message derangement controls. Match total compute, information access, latency, memory, communication, tools and verifier budget; report Pareto frontiers.
+
+Pass 48 artifacts:
+- research/automation_pass48_2026-12-03.md
+- research/claim_evidence_matrix_pass48_addendum.md
+- research/contradictions_open_problems_pass48.md
+- mathematics/pass48_collective_marginal_value_and_synergy.md
+- experiments/pass48_decisive_federation_experiment.md
+- falsification/pass48_federation_advantage.md
+- sources/pass48_source_ledger.md
+- literature_map/pass48_collective_advantage.md
+- architecture/pass48_federation_admission_and_causal_evaluation.md
+
+
+
+## Pass 49 — 2026-12-04: preregistered federation-advantage experiment
+
+Pass 49 adds the preregistered protocol, causal estimands, power-analysis requirements, source ledger, contradictions log, falsification criteria and experiment-control/admission architecture. The key methodological refinement is to randomize evidence ownership independently of organ identity and compare against union-of-evidence single-model, best-of-K, MoE, adapters, ensemble and conventional MAS under multidimensional resource parity. CCE/action-dependency metrics remain secondary until causal edges are validated by intervention or environment ground truth.
+
+
+## Pass 50 — 2026-12-05: heterogeneous latent communication and privacy
+
+Pass 50 revisits connective tissue. Interlat (ACL 2026) demonstrates bounded hidden-state sender–receiver exchange, LatCom (EMNLP 2026) jointly compresses multiple senders into receiver-readable slots, CondenseFlow (Findings ACL 2026) compresses KV state, and ICLC (EMNLP 2026) measures and constrains latent privacy leakage. A heterogeneous dense-KV preprint reports cross-model transfer within a narrow Qwen3 family. ICML 2025 model-stitching results warn that functional alignment does not prove shared information.
+
+The architecture decision is a **Selective Auditable Latent Fabric**, not an always-on universal bloodstream: pair-specific adapters, typed provenance/scope/version envelopes, receiver-side causal utility tests, privacy controls across full transcripts, source-lineage revocation and fail-closed structured/text fallback. Latent utility, semantic fidelity, privacy and total cost are separate gates.
+
+Pass 50 artifacts:
+- research/automation_pass50_2026-12-05.md
+- research/claim_evidence_matrix_pass50_addendum.md
+- research/contradictions_open_problems_pass50.md
+- mathematics/pass50_latent_information_transfer.md
+- experiments/pass50_latent_connective_tissue_backlog.md
+- falsification/pass50_latent_channel_claims.md
+- sources/pass50_source_ledger.md
+- literature_map/pass50_latent_communication_and_security.md
+- architecture/pass50_selective_auditable_latent_fabric.md
