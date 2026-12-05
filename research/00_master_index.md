@@ -235,3 +235,21 @@ Pass 48 artifacts:
 ## Pass 49 — 2026-12-04: preregistered federation-advantage experiment
 
 Pass 49 adds the preregistered protocol, causal estimands, power-analysis requirements, source ledger, contradictions log, falsification criteria and experiment-control/admission architecture. The key methodological refinement is to randomize evidence ownership independently of organ identity and compare against union-of-evidence single-model, best-of-K, MoE, adapters, ensemble and conventional MAS under multidimensional resource parity. CCE/action-dependency metrics remain secondary until causal edges are validated by intervention or environment ground truth.
+
+
+## Pass 50 — 2026-12-05: heterogeneous latent communication and privacy
+
+Pass 50 revisits connective tissue. Interlat (ACL 2026) demonstrates bounded hidden-state sender–receiver exchange, LatCom (EMNLP 2026) jointly compresses multiple senders into receiver-readable slots, CondenseFlow (Findings ACL 2026) compresses KV state, and ICLC (EMNLP 2026) measures and constrains latent privacy leakage. A heterogeneous dense-KV preprint reports cross-model transfer within a narrow Qwen3 family. ICML 2025 model-stitching results warn that functional alignment does not prove shared information.
+
+The architecture decision is a **Selective Auditable Latent Fabric**, not an always-on universal bloodstream: pair-specific adapters, typed provenance/scope/version envelopes, receiver-side causal utility tests, privacy controls across full transcripts, source-lineage revocation and fail-closed structured/text fallback. Latent utility, semantic fidelity, privacy and total cost are separate gates.
+
+Pass 50 artifacts:
+- research/automation_pass50_2026-12-05.md
+- research/claim_evidence_matrix_pass50_addendum.md
+- research/contradictions_open_problems_pass50.md
+- mathematics/pass50_latent_information_transfer.md
+- experiments/pass50_latent_connective_tissue_backlog.md
+- falsification/pass50_latent_channel_claims.md
+- sources/pass50_source_ledger.md
+- literature_map/pass50_latent_communication_and_security.md
+- architecture/pass50_selective_auditable_latent_fabric.md
