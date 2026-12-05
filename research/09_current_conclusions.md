@@ -361,3 +361,17 @@ Adopt the Evolution Governance Envelope as the research target. Keep task-local 
 8. Federation admission should select the simplest sufficient architecture when complementary evidence, genuine parallelism, modality specialization, independent verification or fault-isolation value is absent or uncertain.
 
 Unresolved: whether persistent independently trained heterogeneous organs create unique collective capability or resilience after all stronger simple baselines receive comparable evidence and total resources.
+
+
+## Pass 50 update — 2026-12-05: selective latent connective tissue
+
+1. Interlat (ACL 2026) supports bounded hidden-state communication across heterogeneous agents, but its core evaluation is a two-agent sender–receiver setting without tools, retrieval or multi-round debate.
+2. LatCom (EMNLP 2026) supports receiver-oriented cross-agent latent compression and redundancy removal in its evaluated Qwen-4B configurations; arbitrary cross-family transfer remains unproven.
+3. CondenseFlow (Findings ACL 2026) reports large KV-memory reduction and latency benefits from fixed-size semantic compression; independent reproduction and security testing remain needed.
+4. ICLC (EMNLP 2026) demonstrates that opaque latent payloads can leak private prompts and memory, including accumulated multi-round leakage. Latent opacity is not privacy.
+5. Dense heterogeneous KV alignment (arXiv:2606.13594) and cross-architecture steering transfer (arXiv:2608.05164) are promising preprints, but steering/representation alignment is not equivalent to episode-specific causal evidence transfer.
+6. ICML 2025 model-stitching results show functional alignment can coexist with very different source information. Similarity/stitchability must not be used as a proxy for informational equivalence.
+7. The connective tissue should be selective, pair-/task-specific and hybrid: typed metadata/provenance/scope as control plane; latent payload only when receiver necessity, counterfactual utility and privacy tests pass.
+8. Revoke latent derivatives by source lineage/version; test cache, summary and transcript propagation. On adapter mismatch, OOD, integrity failure or policy denial, fail closed to typed/text/no-transfer.
+9. The next decisive test crosses independent model families and randomized private-evidence ownership, with true/counterfactual/sham/deranged payloads, receiver self-generation, privacy red-teaming, model upgrades and total-cost accounting.
+10. No current evidence establishes a universal latent language, persistent multimodal organ communication, or Holobiont-specific collective advantage.
