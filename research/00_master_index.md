@@ -199,3 +199,21 @@ Pass 46 artifacts:
 - **Pass 51 — communication security (2026-12-06):** internal-channel leakage, black-box topology inference, latent attack persistence and cumulative contextual disclosure require an end-to-end channel threat model. Communication Security Envelope: purpose/scope authorization, minimum-sufficient release, authenticated transport, topology-aware controls, cumulative transcript budgets, receiver isolation, lineage-aware revocation and independent auditing. No claim of formal privacy or recall of already-observed information.
 
 Pass 51 artifacts: research/automation_pass51_2026-12-06.md; research/claim_evidence_matrix_pass51_addendum.md; research/contradictions_open_problems_pass51.md; mathematics/pass51_compositional_information_flow.md; experiments/pass51_communication_security_backlog.md; falsification/pass51_communication_privacy_and_integrity.md; sources/pass51_source_ledger.md; literature_map/pass51_internal_channel_security.md; architecture/pass51_communication_security_envelope.md.
+
+
+## Pass 52 — 2026-12-07: regeneration versus reconstruction
+
+Investigates whether surviving organs can recover a specialist's lost capability after removal. Separates exact parameter recovery, behavioral imitation, capability transfer from retained evidence, and recovery after strict erasure. New sources: open-access federated-distillation survey (2025), FedFree (NeurIPS 2025), FedTED (IEEE TNNLS 2025), FedAK (Scientific Reports 2026), and ReTrace (ICLR 2026).
+
+Conclusion: heterogeneous knowledge transfer is feasible in bounded settings, but it is not evidence of information-free regeneration. Data-free distillation still depends on model priors and synthetic query distributions. ReTrace demonstrates reconstruction from residual unlearning traces, which is a deletion-assurance failure rather than recovery after clean erasure. The new Regeneration Evidence Boundary inventories retained information, estimates capability coverage, audits common-mode sources, and requires blind rare/OOD/safety testing before reintegration.
+
+Artifacts:
+- research/automation_pass52_2026-12-07.md
+- research/claim_evidence_matrix_pass52_addendum.md
+- research/contradictions_open_problems_pass52.md
+- mathematics/pass52_information_limits_and_capability_recovery.md
+- experiments/pass52_peer_assisted_regeneration_backlog.md
+- falsification/pass52_regeneration_claims.md
+- sources/pass52_source_ledger.md
+- literature_map/pass52_capability_recovery_and_distillation.md
+- architecture/pass52_regeneration_evidence_boundary.md
