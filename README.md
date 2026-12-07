@@ -297,3 +297,23 @@ Pass 46 artifacts:
 **Pass 51 — Communication security:** AgentLeak, CIA (ACL 2026), Out of Sight, Not Out of Mind (accepted EMNLP 2026) and AgentCIScope show that internal messages, topology, latent handoffs, caches and repeated interactions create privacy/integrity risks not visible in final-output audits. The Communication Security Envelope adds deterministic purpose/scope checks, minimum-sufficient disclosure, authenticated transport, transcript budgets, receiver isolation, lineage-aware revocation and independent channel auditing. Empirical leakage reduction is not a formal privacy guarantee; already-observed information cannot be assumed recallable.
 
 Pass 47–51 reports and supporting matrices, source ledgers, mathematical notes, experiments, falsification records and architecture specifications are listed in the repository's research index.
+
+
+## Latest research pass
+
+**Pass 52 — 2026-12-07** investigates the Hypernetwork DNA and self-healing claims by separating exact weight recovery, behavioral imitation, capability transfer from retained evidence, and recovery after strict erasure. New evidence includes the open-access 2025 survey of knowledge distillation in federated learning, FedFree (NeurIPS 2025), FedTED (IEEE TNNLS 2025), FedAK (Scientific Reports 2026), and ReTrace (ICLR 2026).
+
+The central conclusion is that heterogeneous capability transfer is feasible in bounded settings, but transfer is not proof of regeneration. Distillation depends on information encoded in teacher outputs, features, examples, public priors or generators. “Data-free” methods still rely on model priors and synthetic query distributions. ReTrace shows residual traces after purported unlearning can support reconstruction attacks; this is evidence of incomplete deletion, not recovery from no information.
+
+The new Regeneration Evidence Boundary inventories every surviving information source, estimates coverage of common/rare/OOD/safety-critical capability slices, and requires blind conformance, common-mode audits and canary promotion. The decisive experiment removes a specialist and independently varies where its unique capability-bearing information remains, including a strict-erasure condition and a single-model union-of-information baseline.
+
+Artifacts:
+- research/automation_pass52_2026-12-07.md
+- research/claim_evidence_matrix_pass52_addendum.md
+- research/contradictions_open_problems_pass52.md
+- mathematics/pass52_information_limits_and_capability_recovery.md
+- experiments/pass52_peer_assisted_regeneration_backlog.md
+- falsification/pass52_regeneration_claims.md
+- sources/pass52_source_ledger.md
+- literature_map/pass52_capability_recovery_and_distillation.md
+- architecture/pass52_regeneration_evidence_boundary.md
