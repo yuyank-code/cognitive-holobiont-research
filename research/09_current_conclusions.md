@@ -322,3 +322,26 @@ Latent communication/compression has bounded peer-reviewed support, but no unive
 8. Extend the Selective Auditable Latent Fabric with deterministic purpose/scope checks, minimum-sufficient disclosure, authenticated transport, topology-aware controls, cumulative transcript budgets, receiver isolation, lineage-aware revocation and independent audit instrumentation.
 9. Report per-channel leakage and end-to-end any-channel exposure separately; declare attacker knowledge, query budget, prior, sensitive attributes and aggregation denominator.
 10. No evidence establishes end-to-end privacy, secure universal latent communication, perfect revocation or a Holobiont-specific privacy advantage.
+
+
+## Pass 52 update — regeneration versus reconstruction (2026-12-07)
+
+1. Separate exact-weight recovery, behavioral imitation, capability transfer from retained evidence, backup restoration, and recovery after strict erasure. They are not interchangeable claims.
+2. Heterogeneous federated knowledge distillation is feasible in bounded settings through logits, features, prototypes, proxy data and data-free generators (open-access 2025 survey; FedFree NeurIPS 2025; FedTED IEEE TNNLS 2025; FedAK Scientific Reports 2026).
+3. “Data-free” does not mean information-free. Synthetic generators, pretrained model priors, teacher outputs and public corpora are information sources whose coverage and provenance must be disclosed.
+4. Distillation can transfer only behavior represented by the teacher over the queried/covered input distribution. Rare capabilities may be absent from the proxy distribution even when aggregate accuracy recovers.
+5. ReTrace (ICLR 2026) shows residual traces after machine unlearning can support reconstruction attacks in its evaluated settings. This is a warning that deletion may be incomplete, not evidence that a capability can be recovered after all distinguishing information has been removed.
+6. No direct evidence in Pass 52 demonstrates autonomous regeneration of an independently trained specialist after its unique capability-bearing information is removed from every surviving organ, cache, dataset and shared generator.
+7. The information-theoretic question must be posed with an explicit observation model: if two candidate lost capabilities induce indistinguishable surviving-state distributions under the same permitted prior, no recovery procedure can reliably identify which was lost.
+8. Capability recovery must be evaluated on rare, OOD, adversarial, calibration and safety slices, not aggregate accuracy alone.
+9. A single model given the same union of permitted surviving evidence and compute is a mandatory baseline. Peer assistance is distinctive only if it adds value beyond that baseline.
+10. Shared hypernetworks, generators, teachers, codecs and datasets are common-mode recovery dependencies. Their compromise can reproduce the original blind spot in every replacement.
+11. Do not reintegrate a replacement until provenance, authorization, blind conformance, rare-slice retention, safety, calibration and rollback checks pass.
+12. “Not recoverable from currently retained information” is an acceptable system diagnosis; it is preferable to fabricating continuity.
+
+### New unresolved questions
+- What is the minimum evidence coverage needed to recover rare specialist capabilities?
+- Can peer-assisted recovery outperform a single learner with the same union of evidence and compute?
+- How much information is lost by episodic summarization before it becomes unrecoverable for a future replacement?
+- Can independent recovery sources reduce common-mode blind spots?
+- How should uncertainty about recovery be calibrated when the original specialist is unavailable for direct comparison?
