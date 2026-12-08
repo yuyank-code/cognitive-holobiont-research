@@ -345,3 +345,27 @@ Latent communication/compression has bounded peer-reviewed support, but no unive
 - How much information is lost by episodic summarization before it becomes unrecoverable for a future replacement?
 - Can independent recovery sources reduce common-mode blind spots?
 - How should uncertainty about recovery be calibrated when the original specialist is unavailable for direct comparison?
+
+
+## Pass 53 update — common-mode failure and federation resilience (2026-12-08)
+
+1. Organ count, provider diversity, architecture labels and prompt variation do not prove independent failure. Measure task-conditional joint correctness/failure and preserve confidence intervals.
+2. Morante & Romero García-Rubio (Discover Informatics, 4 Nov 2026) derive \(N_{eff}=N/[1+(N-1)\rho]\) for the variance of an exchangeable equal-competence/equal-correlation ensemble. This is a diagnostic under assumptions, not a universal information metric. Their MMLU illustration reports approximately 0.85 correlation for same-model temperature/persona variants and 0.38 across five developers; these are not universal constants.
+3. Kim et al. (ICML 2025) evaluate >350 models and find substantial overlap in errors, including cross-provider/architecture correlation. Higher individual capability does not guarantee error independence.
+4. Agent Error Simulator (IEEE eScience 2026) shows format, logic and tool-call faults can be injected reproducibly; in its bounded hierarchical workflow, aggregator-level logic injection caused catastrophic failure. The aggregator and verifier must be fault-injection targets, not assumed-trusted endpoints.
+5. Robust federated aggregation literature warns that non-IID benign updates may look like outliers. Specialist disagreement is not by itself evidence of compromise.
+6. Replicas can share software, policy, trust-root, data, codec and deployment defects. Replication addresses some crash failures but not automatically common-mode semantic failures.
+7. Add Fault-Domain and Diversity Ledger (FDDL): declared dependency graph plus empirically measured task-conditional joint failure, conditional failure lift, recovery behavior and cost.
+8. Evaluate local, shared and compound faults: retrieval poisoning, prompt/policy regression, latent codec/hypernetwork compromise, aggregator/verifier defect, trust-root compromise, tool outage and deployment regression.
+9. Use evidence-lineage-aware aggregation: copies or descendants of one upstream claim are not independent votes. Retain provenance, disagreement, abstention and verifier lineage.
+10. Evaluate graceful degradation and lower-tail utility, not only average completion. Separate detection, quarantine, recovery, correctness, safety and availability.
+11. Compare federation against single-model, same-model replicas, cross-provider ensembles, MoE, static MAS, warm standby and independently verified workflows under full resource accounting.
+12. No evidence yet establishes Holobiont-level Byzantine resilience, zero common-mode failure or superiority over simpler redundancy schemes.
+
+### New open questions
+- Which task-conditional dependencies dominate joint failures in the selected organ set?
+- Can empirical failure diversity be maintained as models/providers update?
+- How independent is the verifier from workers, their data, prompts and orchestration?
+- What minimum fault-domain separation yields useful resilience per unit cost?
+- Can FDDL distinguish legitimate specialization from malicious outlier behavior?
+- Does a replicated control plane survive shared software, trust-root and deployment compromise?
