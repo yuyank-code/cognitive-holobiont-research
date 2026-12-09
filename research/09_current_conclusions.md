@@ -369,3 +369,17 @@ Latent communication/compression has bounded peer-reviewed support, but no unive
 - What minimum fault-domain separation yields useful resilience per unit cost?
 - Can FDDL distinguish legitimate specialization from malicious outlier behavior?
 - Does a replicated control plane survive shared software, trust-root and deployment compromise?
+
+
+## Pass 54 update — 2026-12-09: Byzantine-resilient collaboration
+
+1. SAC (EMNLP 2026) provides peer-reviewed evidence for receiver-side peer evaluation, MSR-inspired filtering and (F+1)-robust graph conditions under an F-local Byzantine model.
+2. Its empirical setting is narrow: n=7/9, one adversarial behavior, single-turn responses and no tools/dynamic networks. The authors identify receiver-side evaluator error and overconfident rejection of correct peers as key limitations.
+3. SAC's formal graph condition does not prove semantic truth; it bounds influence under assumptions about local fault scope, graph structure and scoring behavior.
+4. ProtocolBench (ICML 2026) shows communication protocol choice affects task success, latency, bytes and fail-storm recovery. Protocol routing should be scenario-conditioned, not universal.
+5. MAS-FIRE (preprint) and Agent Error Simulator (IEEE eScience 2026) support process-level fault injection; aggregator-level logic faults can collapse a hierarchy even when workers are protected.
+6. Separate epistemic consensus from protocol/authority consensus. LLMs may critique claims; deterministic mechanisms commit membership, policy, revocation, budgets and irreversible effects.
+7. Preserve valid minority expertise. Disagreement or low peer score is not sufficient evidence for quarantine; include independent evidence checks and abstention.
+8. Test contagion, equivocation, collusion, Sybil identities, compromised evaluators, aggregator faults, partitions, tool effects and multi-round memory propagation.
+9. Count total calls, tokens, bytes, verifier work, latency and graph density; robustness improvements have communication and inference costs.
+10. No evidence establishes universal Byzantine tolerance, long-horizon heterogeneous tool safety, AGI, consciousness or immortality.
