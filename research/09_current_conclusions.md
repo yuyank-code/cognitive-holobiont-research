@@ -383,3 +383,31 @@ Latent communication/compression has bounded peer-reviewed support, but no unive
 8. Test contagion, equivocation, collusion, Sybil identities, compromised evaluators, aggregator faults, partitions, tool effects and multi-round memory propagation.
 9. Count total calls, tokens, bytes, verifier work, latency and graph density; robustness improvements have communication and inference costs.
 10. No evidence establishes universal Byzantine tolerance, long-horizon heterogeneous tool safety, AGI, consciousness or immortality.
+
+
+## Pass 55 update — 2026-12-10: runtime assurance and effect finality
+
+1. Formal runtime verification can detect finite-trace violations only when required predicates are observable and correctly grounded; it does not validate the semantic adequacy of the specification.
+2. The ACM 2026 MFOTL/MonPoly study reports 71.8% of STAC attack chains and 70.1% of successful AgentDojo attacks flagged, but 29.3% benign firing. Missing approvals/timestamps make history-sensitive obligations less discriminating.
+3. Provenance must be bound to the actual retrieval/action event. Attacker-controlled provenance text is not a trustworthy authorization record.
+4. RefineAct (ASE 2026) reports reduced failure incidence (77% to 39%) and improved task-quality score (1.0 to 1.9/3) on 144 ToolEmu tasks. Its natural-language-to-formal-specification stage remains fallible.
+5. SOTERIA (NeurIPS 2026) motivates verified plan construction before tool invocation plus runtime enforcement. Guarantees remain conditional on specification, contracts and modeled environment state.
+6. A 38-study safe-agent survey preprint finds specification translation unreliable in one PDDL benchmark and documents verifier tax: aggressive blocking can collapse safe-and-correct task completion when no safe alternative plan exists. Evidence certainty for most principal claims is rated very low.
+7. Runtime dependability certificates should be revoked when model, tool, resource, identity or environment assumptions change; a stale capability certificate must not authorize action.
+8. Separate monitorability, preventability, recoverability and semantic correctness. A monitor can identify a bad prefix; a gateway can prevent an effect; a compensating action may recover only some committed effects.
+9. Introduce Contracted Effect Gateway (CEG): typed action contract, authority epoch/fencing, provenance-bound approval, pre/postconditions, budget and expiry checks, runtime monitor, pre-effect gateway, durable receipt and independent reconciliation.
+10. A timeout is an unknown external-effect state, not proof of failure. Do not retry ambiguous non-idempotent effects without destination idempotency or authoritative reconciliation.
+11. Monitor, gateway, policy root, event journal and receipt service are part of the trusted computing base and must be fault-injected independently. The coordinator must not bypass the gateway.
+12. Evaluate safe-and-correct completion, unsafe committed effects, false blocks, safe recovery, unresolved/duplicate effects, audit completeness, latency and total verifier cost. Zero unsafe actions by blocking all actions is not success.
+13. No evidence establishes universal safe autonomy, complete prevention, zero verifier tax or end-to-end safety for a self-modifying heterogeneous federation.
+
+### New open questions
+- What trace schema binds identity, authority, approval, provenance, timestamps, tool invocation and receipt without trusting the organ's narrative?
+- How can an independently validated specification compiler expose ambiguity instead of silently choosing a permissive interpretation?
+- Which safe alternative plans can be verified after an action is blocked?
+- How are partial or irreversible effects reconciled and compensated?
+- Can the gateway remain safe under coordinator partition, key rotation and organ replacement?
+- What assurance is possible when latent messages cause downstream actions but their semantics are not visible to the monitor?
+
+### Architecture decision
+Adopt CEG as a proposed enforcement boundary, not a claim of proven Holobiont safety. Keep deterministic authorization and effect finality outside LLM organs; let organs propose, critique and plan. Unknown policy/trace/effect states cause protected actions to pause, with explicitly bounded read-only/degraded operation where safe.
