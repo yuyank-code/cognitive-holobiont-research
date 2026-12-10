@@ -330,3 +330,13 @@ Artifacts: research/automation_pass53_2026-12-08.md; research/claim_evidence_mat
 
 ## Latest research — Pass 54 (2026-12-09)
 Pass 54 investigates Byzantine-resilient collaboration among heterogeneous organs. It adds peer-reviewed evidence from SAC (EMNLP 2026) and ProtocolBench (ICML 2026), plus MAS-FIRE and IEEE Agent Error Simulator fault-injection work. The resulting Byzantine-Aware Evidence Protocol separates epistemic filtering from deterministic authority commits. The evidence is bounded: SAC tests n=7/9, a narrow adversary and single-turn tasks; it does not prove truth or long-horizon tool safety. See `research/automation_pass54_2026-12-09.md` and the nine Pass 54 artifacts.
+
+## Latest research pass — Pass 55 (2026-12-10)
+
+Pass 55 investigates runtime assurance at the boundary between specialist cognition and external effects. New evidence includes the ACM 2026 MFOTL/MonPoly same-benchmark study, RefineAct (ASE 2026), SOTERIA (NeurIPS 2026), the 38-study safe-agent specification/verification survey preprint, and IEEE CASE 2026 runtime dependability certificates.
+
+The central conclusion: formal monitoring can enforce only the properties that are correctly specified and represented in a trustworthy trace. Generic temporal rules had 29.3% benign firing in the evaluated corpora because approvals and timestamps were absent. RefineAct reports improved safety and task quality on 144 ToolEmu tasks, but intent-to-specification remains fallible. The safe-agent survey highlights the verifier tax: blocking unsafe actions can also destroy safe-and-correct task completion when no verified alternative plan exists.
+
+The proposed Contracted Effect Gateway (CEG) combines typed action contracts, current authority/epoch checks, runtime monitoring, pre-effect enforcement, durable receipts, idempotency/reconciliation, and safe alternative planning. A timeout is not proof that an external effect failed. The gateway and monitor must remain separate from the proposing organ and replaceable coordinator. No universal safety guarantee is claimed.
+
+Pass 55 artifacts are listed in the master index.
