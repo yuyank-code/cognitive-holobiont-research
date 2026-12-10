@@ -240,3 +240,22 @@ Artifacts: research/automation_pass53_2026-12-08.md; research/claim_evidence_mat
 - architecture/pass54_byzantine_aware_evidence_protocol.md
 
 Pass 54 synthesis: bounded peer-reviewed evidence now supports receiver-side Byzantine filtering and graph-aware collaboration for short, objectively verifiable tasks. This does not establish general Byzantine truth discovery, dynamic long-horizon resilience, or safe tool execution. Keep epistemic collaboration separate from the deterministic authority plane.
+
+## Pass 55 — 2026-12-10: runtime assurance and external-effect contracts
+
+Investigates how the Holobiont prevents unsafe actions while preserving useful task completion. New evidence: ACM 2026 MFOTL/MonPoly trace-replay study (AgentDojo, STAC, R-Judge); RefineAct (ASE 2026, 144 ToolEmu tasks); SOTERIA (NeurIPS 2026); 38-study safe-agent verification survey preprint; IEEE CASE 2026 runtime dependability certificates.
+
+Conclusion: runtime verification is bounded by specification correctness and trace completeness. Generic MFOTL obligations flagged 71.8% of STAC attack chains and 70.1% of successful AgentDojo attacks but also 29.3% of benign runs. Missing approvals/timestamps and attacker-controlled provenance undermine discrimination. RefineAct improves safety and task quality in its finite benchmark, while the survey highlights verifier tax when blocking lacks a safe alternative. Formal compliance does not prove that the formal specification captures user intent.
+
+Architecture: Contracted Effect Gateway (CEG), enforcing typed preconditions, authority epoch/fencing, provenance-bound approvals, temporal obligations, pre-effect checks, durable receipts, idempotency and reconciliation. Ambiguous external effects are not blindly retried. Unknown monitor verdicts pause protected effects; read-only work may continue under declared degraded modes.
+
+Artifacts:
+- research/automation_pass55_2026-12-10.md
+- research/claim_evidence_matrix_pass55_addendum.md
+- research/contradictions_open_problems_pass55.md
+- mathematics/pass55_runtime_assurance_and_effect_finality.md
+- experiments/pass55_contract_enforcement_and_verifier_tax.md
+- falsification/pass55_runtime_assurance.md
+- sources/pass55_source_ledger.md
+- literature_map/pass55_runtime_verification_and_agent_contracts.md
+- architecture/pass55_contracted_effect_gateway.md
