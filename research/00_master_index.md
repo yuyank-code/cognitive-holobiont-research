@@ -259,3 +259,19 @@ Artifacts:
 - sources/pass55_source_ledger.md
 - literature_map/pass55_runtime_verification_and_agent_contracts.md
 - architecture/pass55_contracted_effect_gateway.md
+
+## Pass 56 artifacts — 2026-12-11
+
+- [Full report](automation_pass56_2026-12-11.md)
+- [Claim–evidence matrix](claim_evidence_matrix_pass56_addendum.md)
+- [Contradictions and open problems](contradictions_open_problems_pass56.md)
+- [Mathematical formalization](../mathematics/pass56_information_coverage_and_effect_semantics.md)
+- [Experiment backlog](../experiments/pass56_information_elicitation_and_effect_finality.md)
+- [Falsification framework](../falsification/pass56_collective_information_and_effect_finality.md)
+- [Source ledger](../sources/pass56_source_ledger.md)
+- [Living literature map](../literature_map/pass56_information_discovery_and_transactions.md)
+- [ESC architecture](../architecture/pass56_elicit_synthesize_commit.md)
+
+### Current synthesis — Pass 56
+
+The federation must actively elicit private decision-relevant facts; shared conversation does not automatically pool distributed evidence. HiddenBench (ICML 2026) exposes premature convergence on already-shared facts. Add typed evidence inventories, proposition coverage, targeted queries, provenance and counterfactual omission tests. Separately, external actions require destination-level idempotency or transaction semantics: an acknowledgement timeout does not prove non-commit, and verification-only retry cannot guarantee exactly-once under unbounded late commits. ESC separates Elicit, Synthesize, Commit and Reconcile. Holobiont advantage remains unproven against a single model given the same union of evidence and compute.
