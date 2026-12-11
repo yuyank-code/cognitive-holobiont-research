@@ -340,3 +340,7 @@ The central conclusion: formal monitoring can enforce only the properties that a
 The proposed Contracted Effect Gateway (CEG) combines typed action contracts, current authority/epoch checks, runtime monitoring, pre-effect enforcement, durable receipts, idempotency/reconciliation, and safe alternative planning. A timeout is not proof that an external effect failed. The gateway and monitor must remain separate from the proposing organ and replaceable coordinator. No universal safety guarantee is claimed.
 
 Pass 55 artifacts are listed in the master index.
+
+## Latest research — Pass 56 (2026-12-11)
+
+Pass 56 integrates **Elicit–Synthesize–Commit (ESC)**: organs must actively surface private, decision-relevant evidence before synthesis, then execute external effects through destination-enforced idempotency/transaction semantics. HiddenBench (ICML 2026) reports a large gap between distributed-information collaboration and a single agent given complete information; LIMBO (September 2026 preprint) shows that exactly-once effects cannot be guaranteed by verification-only retries under unbounded late commits. See [Pass 56 report](research/automation_pass56_2026-12-11.md), [ESC architecture](architecture/pass56_elicit_synthesize_commit.md), and [experiment protocol](experiments/pass56_information_elicitation_and_effect_finality.md).
