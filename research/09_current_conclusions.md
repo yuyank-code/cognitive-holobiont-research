@@ -411,3 +411,15 @@ Latent communication/compression has bounded peer-reviewed support, but no unive
 
 ### Architecture decision
 Adopt CEG as a proposed enforcement boundary, not a claim of proven Holobiont safety. Keep deterministic authorization and effect finality outside LLM organs; let organs propose, critique and plan. Unknown policy/trace/effect states cause protected actions to pause, with explicitly bounded read-only/degraded operation where safe.
+
+## Pass 56 update — 2026-12-11: information elicitation and effect finality
+
+1. HiddenBench (ICML 2026, 65 tasks, 15 frontier models) reports 30.1% multi-agent accuracy with distributed information versus 80.7% for a single agent given complete information. Current agents often fail to recognize latent information asymmetry and converge before eliciting unique facts.
+2. A lightweight structured protocol improves collective reasoning in HiddenBench; more communication depth or group size alone did not resolve the failure in tested settings.
+3. The federation must track what remains privately held and unelicited. Add typed evidence inventories, proposition coverage and targeted questioning; inventory declarations themselves are untrusted claims and need audits.
+4. Findings EMNLP 2026 shows baseline failure risk can be predicted well (AUROC 0.8847 in the reported setting), but predicting which specific collaboration protocol pays off is much harder (PER/Broadcast AUPRC 0.1674/0.1041). Protocol routing needs held-out task-family validation and regret accounting.
+5. LIMBO (September 2026 preprint, 25,930 episodes) shows model reasoning/read-back handles some lost acknowledgements, but late commits and duplicate delivery cause high duplication. The authors prove verification-only policies cannot guarantee exactly-once under unbounded late commits.
+6. Destination idempotency keys/transactions and durable receipts are the reliable boundary for external-effect deduplication. Timeout is UNKNOWN/PENDING, not proof of failure; agent success reports are not authoritative receipts.
+7. Refine Pass 55 CEG into Elicit–Synthesize–Commit (ESC): discover evidence, preserve provenance/dissent, then authorize and commit through a transactional effect gateway and reconcile against durable receipts.
+8. Falsification requires comparison against a single model with the same union of evidence and compute; latent messages must beat structured messages, deranged payloads and receiver self-generation. Safe abstention and blocked actions are not counted as task success.
+9. No evidence establishes that the full heterogeneous Holobiont reliably elicits all private facts, chooses optimal protocols out of distribution, or guarantees exactly-once effects across arbitrary external tools.
