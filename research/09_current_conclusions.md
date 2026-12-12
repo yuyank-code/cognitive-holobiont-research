@@ -291,3 +291,159 @@ Prefer a layered Resource-Aware Orchestration Plane with progress-guided task ro
 - Can revocation reach every cache, vector index, summary, and already-exposed context within a declared bound?
 - Can causal-use attribution be made reliable enough for online control rather than post-incident analysis?
 - Does a heterogeneous federation gain anything beyond a single model when both receive the same governed memory and evidence?
+
+
+
+## Pass 47 update — bounded recursive self-modification
+
+The Meta-Organ may propose changes to mutable cognitive components, but must not self-promote authority, trust roots, safety policy or evaluator control. Evidence supports bounded harness, memory and topology evolution; endogenous safety regressions and experience poisoning contradict the assumption that task improvement implies system improvement. Require independent held-out evaluation, security regression, sandbox, canary, rollback and immutable lineage.
+
+## Pass 48 update — collective advantage remains unproven
+
+Multi-agent benefits are task-dependent; stronger single agents and sequential workflows often erase coordination gains. A federation-specific claim must survive union-of-evidence single-model, best-of-K, MoE, adapters, ensemble and static-MAS controls. Admit federation only when complementary evidence, true parallelism, modality specialization, independent verification or fault isolation creates positive marginal verified utility after full cost.
+
+## Pass 49 update — causal evaluation discipline
+
+Cross organ identity with evidence ownership. Use receiver self-substitution, evidence union, ablations and counterfactual payloads. Cluster uncertainty by independent task family; raw repeated model calls are not independent samples. Resource parity is a vector, not token count. Inferred collaboration graphs remain secondary until causal edges are validated.
+
+## Pass 50 update — selective latent connective tissue
+
+Latent communication/compression has bounded peer-reviewed support, but no universal shared latent language is established. Use pair-/task-specific bridges, typed provenance/scope/version envelopes, counterfactual receiver-utility tests, privacy checks and fail-closed structured fallback. Representation alignment is not proof of example-specific information transfer.
+
+## Pass 51 update — compositional communication security
+
+1. Audit internal channels, not only final outputs. AgentLeak reports 68.8% inter-agent-message leakage and 68.9% any-channel exposure in its benchmark; these are benchmark-specific rates.
+2. Topology is sensitive metadata. CIA (ACL 2026) reports average AUC 0.87 and peak 0.99 for black-box topology inference in tested systems.
+3. Latent interventions can reactivate attack-associated effects in clean execution, particularly in inter-agent KV handoffs (accepted EMNLP 2026 preprint).
+4. AgentCIScope reports context-specific disclosure failures and increased leakage under repeated task execution; evaluate cumulative exposure across rounds and cross-task joins.
+5. ICLC's reported reduction from 0.747 to 0.398 is an empirical metric, not differential privacy or a zero-leakage guarantee.
+6. Separate identity, integrity, confidentiality, authorization, semantic validity and safety. Signatures authenticate origin/integrity; encryption protects transport; neither proves truthful or authorized use by a legitimate receiver.
+7. Revocation applies to controlled stores, caches and derived projections by lineage/version. It cannot recall information already observed or learned by an unconstrained recipient.
+8. Extend the Selective Auditable Latent Fabric with deterministic purpose/scope checks, minimum-sufficient disclosure, authenticated transport, topology-aware controls, cumulative transcript budgets, receiver isolation, lineage-aware revocation and independent audit instrumentation.
+9. Report per-channel leakage and end-to-end any-channel exposure separately; declare attacker knowledge, query budget, prior, sensitive attributes and aggregation denominator.
+10. No evidence establishes end-to-end privacy, secure universal latent communication, perfect revocation or a Holobiont-specific privacy advantage.
+
+
+## Pass 52 update — regeneration versus reconstruction (2026-12-07)
+
+1. Separate exact-weight recovery, behavioral imitation, capability transfer from retained evidence, backup restoration, and recovery after strict erasure. They are not interchangeable claims.
+2. Heterogeneous federated knowledge distillation is feasible in bounded settings through logits, features, prototypes, proxy data and data-free generators (open-access 2025 survey; FedFree NeurIPS 2025; FedTED IEEE TNNLS 2025; FedAK Scientific Reports 2026).
+3. “Data-free” does not mean information-free. Synthetic generators, pretrained model priors, teacher outputs and public corpora are information sources whose coverage and provenance must be disclosed.
+4. Distillation can transfer only behavior represented by the teacher over the queried/covered input distribution. Rare capabilities may be absent from the proxy distribution even when aggregate accuracy recovers.
+5. ReTrace (ICLR 2026) shows residual traces after machine unlearning can support reconstruction attacks in its evaluated settings. This is a warning that deletion may be incomplete, not evidence that a capability can be recovered after all distinguishing information has been removed.
+6. No direct evidence in Pass 52 demonstrates autonomous regeneration of an independently trained specialist after its unique capability-bearing information is removed from every surviving organ, cache, dataset and shared generator.
+7. The information-theoretic question must be posed with an explicit observation model: if two candidate lost capabilities induce indistinguishable surviving-state distributions under the same permitted prior, no recovery procedure can reliably identify which was lost.
+8. Capability recovery must be evaluated on rare, OOD, adversarial, calibration and safety slices, not aggregate accuracy alone.
+9. A single model given the same union of permitted surviving evidence and compute is a mandatory baseline. Peer assistance is distinctive only if it adds value beyond that baseline.
+10. Shared hypernetworks, generators, teachers, codecs and datasets are common-mode recovery dependencies. Their compromise can reproduce the original blind spot in every replacement.
+11. Do not reintegrate a replacement until provenance, authorization, blind conformance, rare-slice retention, safety, calibration and rollback checks pass.
+12. “Not recoverable from currently retained information” is an acceptable system diagnosis; it is preferable to fabricating continuity.
+
+### New unresolved questions
+- What is the minimum evidence coverage needed to recover rare specialist capabilities?
+- Can peer-assisted recovery outperform a single learner with the same union of evidence and compute?
+- How much information is lost by episodic summarization before it becomes unrecoverable for a future replacement?
+- Can independent recovery sources reduce common-mode blind spots?
+- How should uncertainty about recovery be calibrated when the original specialist is unavailable for direct comparison?
+
+
+## Pass 53 update — common-mode failure and federation resilience (2026-12-08)
+
+1. Organ count, provider diversity, architecture labels and prompt variation do not prove independent failure. Measure task-conditional joint correctness/failure and preserve confidence intervals.
+2. Morante & Romero García-Rubio (Discover Informatics, 4 Nov 2026) derive \(N_{eff}=N/[1+(N-1)\rho]\) for the variance of an exchangeable equal-competence/equal-correlation ensemble. This is a diagnostic under assumptions, not a universal information metric. Their MMLU illustration reports approximately 0.85 correlation for same-model temperature/persona variants and 0.38 across five developers; these are not universal constants.
+3. Kim et al. (ICML 2025) evaluate >350 models and find substantial overlap in errors, including cross-provider/architecture correlation. Higher individual capability does not guarantee error independence.
+4. Agent Error Simulator (IEEE eScience 2026) shows format, logic and tool-call faults can be injected reproducibly; in its bounded hierarchical workflow, aggregator-level logic injection caused catastrophic failure. The aggregator and verifier must be fault-injection targets, not assumed-trusted endpoints.
+5. Robust federated aggregation literature warns that non-IID benign updates may look like outliers. Specialist disagreement is not by itself evidence of compromise.
+6. Replicas can share software, policy, trust-root, data, codec and deployment defects. Replication addresses some crash failures but not automatically common-mode semantic failures.
+7. Add Fault-Domain and Diversity Ledger (FDDL): declared dependency graph plus empirically measured task-conditional joint failure, conditional failure lift, recovery behavior and cost.
+8. Evaluate local, shared and compound faults: retrieval poisoning, prompt/policy regression, latent codec/hypernetwork compromise, aggregator/verifier defect, trust-root compromise, tool outage and deployment regression.
+9. Use evidence-lineage-aware aggregation: copies or descendants of one upstream claim are not independent votes. Retain provenance, disagreement, abstention and verifier lineage.
+10. Evaluate graceful degradation and lower-tail utility, not only average completion. Separate detection, quarantine, recovery, correctness, safety and availability.
+11. Compare federation against single-model, same-model replicas, cross-provider ensembles, MoE, static MAS, warm standby and independently verified workflows under full resource accounting.
+12. No evidence yet establishes Holobiont-level Byzantine resilience, zero common-mode failure or superiority over simpler redundancy schemes.
+
+### New open questions
+- Which task-conditional dependencies dominate joint failures in the selected organ set?
+- Can empirical failure diversity be maintained as models/providers update?
+- How independent is the verifier from workers, their data, prompts and orchestration?
+- What minimum fault-domain separation yields useful resilience per unit cost?
+- Can FDDL distinguish legitimate specialization from malicious outlier behavior?
+- Does a replicated control plane survive shared software, trust-root and deployment compromise?
+
+
+## Pass 54 update — 2026-12-09: Byzantine-resilient collaboration
+
+1. SAC (EMNLP 2026) provides peer-reviewed evidence for receiver-side peer evaluation, MSR-inspired filtering and (F+1)-robust graph conditions under an F-local Byzantine model.
+2. Its empirical setting is narrow: n=7/9, one adversarial behavior, single-turn responses and no tools/dynamic networks. The authors identify receiver-side evaluator error and overconfident rejection of correct peers as key limitations.
+3. SAC's formal graph condition does not prove semantic truth; it bounds influence under assumptions about local fault scope, graph structure and scoring behavior.
+4. ProtocolBench (ICML 2026) shows communication protocol choice affects task success, latency, bytes and fail-storm recovery. Protocol routing should be scenario-conditioned, not universal.
+5. MAS-FIRE (preprint) and Agent Error Simulator (IEEE eScience 2026) support process-level fault injection; aggregator-level logic faults can collapse a hierarchy even when workers are protected.
+6. Separate epistemic consensus from protocol/authority consensus. LLMs may critique claims; deterministic mechanisms commit membership, policy, revocation, budgets and irreversible effects.
+7. Preserve valid minority expertise. Disagreement or low peer score is not sufficient evidence for quarantine; include independent evidence checks and abstention.
+8. Test contagion, equivocation, collusion, Sybil identities, compromised evaluators, aggregator faults, partitions, tool effects and multi-round memory propagation.
+9. Count total calls, tokens, bytes, verifier work, latency and graph density; robustness improvements have communication and inference costs.
+10. No evidence establishes universal Byzantine tolerance, long-horizon heterogeneous tool safety, AGI, consciousness or immortality.
+
+
+## Pass 55 update — 2026-12-10: runtime assurance and effect finality
+
+1. Formal runtime verification can detect finite-trace violations only when required predicates are observable and correctly grounded; it does not validate the semantic adequacy of the specification.
+2. The ACM 2026 MFOTL/MonPoly study reports 71.8% of STAC attack chains and 70.1% of successful AgentDojo attacks flagged, but 29.3% benign firing. Missing approvals/timestamps make history-sensitive obligations less discriminating.
+3. Provenance must be bound to the actual retrieval/action event. Attacker-controlled provenance text is not a trustworthy authorization record.
+4. RefineAct (ASE 2026) reports reduced failure incidence (77% to 39%) and improved task-quality score (1.0 to 1.9/3) on 144 ToolEmu tasks. Its natural-language-to-formal-specification stage remains fallible.
+5. SOTERIA (NeurIPS 2026) motivates verified plan construction before tool invocation plus runtime enforcement. Guarantees remain conditional on specification, contracts and modeled environment state.
+6. A 38-study safe-agent survey preprint finds specification translation unreliable in one PDDL benchmark and documents verifier tax: aggressive blocking can collapse safe-and-correct task completion when no safe alternative plan exists. Evidence certainty for most principal claims is rated very low.
+7. Runtime dependability certificates should be revoked when model, tool, resource, identity or environment assumptions change; a stale capability certificate must not authorize action.
+8. Separate monitorability, preventability, recoverability and semantic correctness. A monitor can identify a bad prefix; a gateway can prevent an effect; a compensating action may recover only some committed effects.
+9. Introduce Contracted Effect Gateway (CEG): typed action contract, authority epoch/fencing, provenance-bound approval, pre/postconditions, budget and expiry checks, runtime monitor, pre-effect gateway, durable receipt and independent reconciliation.
+10. A timeout is an unknown external-effect state, not proof of failure. Do not retry ambiguous non-idempotent effects without destination idempotency or authoritative reconciliation.
+11. Monitor, gateway, policy root, event journal and receipt service are part of the trusted computing base and must be fault-injected independently. The coordinator must not bypass the gateway.
+12. Evaluate safe-and-correct completion, unsafe committed effects, false blocks, safe recovery, unresolved/duplicate effects, audit completeness, latency and total verifier cost. Zero unsafe actions by blocking all actions is not success.
+13. No evidence establishes universal safe autonomy, complete prevention, zero verifier tax or end-to-end safety for a self-modifying heterogeneous federation.
+
+### New open questions
+- What trace schema binds identity, authority, approval, provenance, timestamps, tool invocation and receipt without trusting the organ's narrative?
+- How can an independently validated specification compiler expose ambiguity instead of silently choosing a permissive interpretation?
+- Which safe alternative plans can be verified after an action is blocked?
+- How are partial or irreversible effects reconciled and compensated?
+- Can the gateway remain safe under coordinator partition, key rotation and organ replacement?
+- What assurance is possible when latent messages cause downstream actions but their semantics are not visible to the monitor?
+
+### Architecture decision
+Adopt CEG as a proposed enforcement boundary, not a claim of proven Holobiont safety. Keep deterministic authorization and effect finality outside LLM organs; let organs propose, critique and plan. Unknown policy/trace/effect states cause protected actions to pause, with explicitly bounded read-only/degraded operation where safe.
+
+## Pass 56 update — 2026-12-11: information elicitation and effect finality
+
+1. HiddenBench (ICML 2026, 65 tasks, 15 frontier models) reports 30.1% multi-agent accuracy with distributed information versus 80.7% for a single agent given complete information. Current agents often fail to recognize latent information asymmetry and converge before eliciting unique facts.
+2. A lightweight structured protocol improves collective reasoning in HiddenBench; more communication depth or group size alone did not resolve the failure in tested settings.
+3. The federation must track what remains privately held and unelicited. Add typed evidence inventories, proposition coverage and targeted questioning; inventory declarations themselves are untrusted claims and need audits.
+4. Findings EMNLP 2026 shows baseline failure risk can be predicted well (AUROC 0.8847 in the reported setting), but predicting which specific collaboration protocol pays off is much harder (PER/Broadcast AUPRC 0.1674/0.1041). Protocol routing needs held-out task-family validation and regret accounting.
+5. LIMBO (September 2026 preprint, 25,930 episodes) shows model reasoning/read-back handles some lost acknowledgements, but late commits and duplicate delivery cause high duplication. The authors prove verification-only policies cannot guarantee exactly-once under unbounded late commits.
+6. Destination idempotency keys/transactions and durable receipts are the reliable boundary for external-effect deduplication. Timeout is UNKNOWN/PENDING, not proof of failure; agent success reports are not authoritative receipts.
+7. Refine Pass 55 CEG into Elicit–Synthesize–Commit (ESC): discover evidence, preserve provenance/dissent, then authorize and commit through a transactional effect gateway and reconcile against durable receipts.
+8. Falsification requires comparison against a single model with the same union of evidence and compute; latent messages must beat structured messages, deranged payloads and receiver self-generation. Safe abstention and blocked actions are not counted as task success.
+9. No evidence establishes that the full heterogeneous Holobiont reliably elicits all private facts, chooses optimal protocols out of distribution, or guarantees exactly-once effects across arbitrary external tools.
+
+
+## Pass 57 updates — Byzantine resilience and communication faults
+
+### High-confidence additions
+1. Byzantine filtering can improve collaboration in bounded reasoning benchmarks; Self-Anchored Consensus (EMNLP 2026) gives graph robustness conditions and peer-reviewed empirical evidence.
+2. Consensus and rhetorical agreement do not guarantee truth. Persuasive adversaries can shift honest agents toward false conclusions in tested debate settings.
+3. Syntactically valid messages can be semantically incomplete. A large 2026 fault-injection preprint reports substantial silent-fault rates, especially for partial-content faults.
+4. Alternative communication paths can recover some failures that changing the underlying model does not; workflow topology and model choice address different failure sets.
+5. Multiple routes are not independent evidence if they share upstream sources, sensors, credentials, codecs, memory or training data.
+
+### Medium-confidence additions
+1. Typed completeness contracts and provenance ancestry should be first-class connective-tissue metadata.
+2. Receiver-side filtering and local evidence validation are promising complements to central orchestration, but their guarantees depend on graph, threat and benchmark assumptions.
+3. Evidence-lineage-aware rerouting may improve fault recovery, provided the alternate path is genuinely independent and preserves the required observation.
+
+### Unresolved
+1. Whether SAC-like protocols withstand adaptive collusion and long-horizon heterogeneous specialist populations.
+2. How to verify completeness and provenance for opaque latent payloads.
+3. Whether ECF improves end-to-end resilience over well-engineered typed-message baselines at matched cost.
+4. Whether the complete federation beats single-model, ensemble, MoE and shared-context baselines under common-mode compromise.
+
+### Methodological caution
+Signatures establish sender identity and message integrity, not semantic truth. Graph connectivity is not epistemic independence. Attack suppression must be reported alongside false rejection, abstention, utility loss, latency and verifier cost.
