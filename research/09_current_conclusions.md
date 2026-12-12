@@ -423,3 +423,27 @@ Adopt CEG as a proposed enforcement boundary, not a claim of proven Holobiont sa
 7. Refine Pass 55 CEG into Elicit–Synthesize–Commit (ESC): discover evidence, preserve provenance/dissent, then authorize and commit through a transactional effect gateway and reconcile against durable receipts.
 8. Falsification requires comparison against a single model with the same union of evidence and compute; latent messages must beat structured messages, deranged payloads and receiver self-generation. Safe abstention and blocked actions are not counted as task success.
 9. No evidence establishes that the full heterogeneous Holobiont reliably elicits all private facts, chooses optimal protocols out of distribution, or guarantees exactly-once effects across arbitrary external tools.
+
+
+## Pass 57 updates — Byzantine resilience and communication faults
+
+### High-confidence additions
+1. Byzantine filtering can improve collaboration in bounded reasoning benchmarks; Self-Anchored Consensus (EMNLP 2026) gives graph robustness conditions and peer-reviewed empirical evidence.
+2. Consensus and rhetorical agreement do not guarantee truth. Persuasive adversaries can shift honest agents toward false conclusions in tested debate settings.
+3. Syntactically valid messages can be semantically incomplete. A large 2026 fault-injection preprint reports substantial silent-fault rates, especially for partial-content faults.
+4. Alternative communication paths can recover some failures that changing the underlying model does not; workflow topology and model choice address different failure sets.
+5. Multiple routes are not independent evidence if they share upstream sources, sensors, credentials, codecs, memory or training data.
+
+### Medium-confidence additions
+1. Typed completeness contracts and provenance ancestry should be first-class connective-tissue metadata.
+2. Receiver-side filtering and local evidence validation are promising complements to central orchestration, but their guarantees depend on graph, threat and benchmark assumptions.
+3. Evidence-lineage-aware rerouting may improve fault recovery, provided the alternate path is genuinely independent and preserves the required observation.
+
+### Unresolved
+1. Whether SAC-like protocols withstand adaptive collusion and long-horizon heterogeneous specialist populations.
+2. How to verify completeness and provenance for opaque latent payloads.
+3. Whether ECF improves end-to-end resilience over well-engineered typed-message baselines at matched cost.
+4. Whether the complete federation beats single-model, ensemble, MoE and shared-context baselines under common-mode compromise.
+
+### Methodological caution
+Signatures establish sender identity and message integrity, not semantic truth. Graph connectivity is not epistemic independence. Attack suppression must be reported alongside false rejection, abstention, utility loss, latency and verifier cost.
