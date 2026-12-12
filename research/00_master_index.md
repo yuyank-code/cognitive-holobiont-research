@@ -275,3 +275,23 @@ Artifacts:
 ### Current synthesis — Pass 56
 
 The federation must actively elicit private decision-relevant facts; shared conversation does not automatically pool distributed evidence. HiddenBench (ICML 2026) exposes premature convergence on already-shared facts. Add typed evidence inventories, proposition coverage, targeted queries, provenance and counterfactual omission tests. Separately, external actions require destination-level idempotency or transaction semantics: an acknowledgement timeout does not prove non-commit, and verification-only retry cannot guarantee exactly-once under unbounded late commits. ESC separates Elicit, Synthesize, Commit and Reconcile. Holobiont advantage remains unproven against a single model given the same union of evidence and compute.
+
+
+## Pass 57 — 2026-12-12: Byzantine resilience and silent communication faults
+
+Investigates whether the immune system and connective tissue can preserve trustworthy evidence under malicious peers and silent message faults. New evidence: Self-Anchored Consensus (EMNLP 2026, peer-reviewed); *When Messages Go Wrong* (arXiv:2610.15459 preprint, >29,000 executions); and a Scientific Reports 2026 study of persuasion-driven adversarial influence.
+
+Conclusion: receiver-side decentralized filtering has bounded peer-reviewed support, but semantic truth is not guaranteed by consensus. Partial-content faults can remain syntactically valid and silent. Flat/alternate paths sometimes recover evidence lost by sequential or hierarchical workflows, but only if the surviving route retains a trustworthy source. Distinguish network redundancy from epistemic independence; shared upstream sensors, credentials, memory, codecs and training sources create common-mode failure.
+
+Architecture: Evidence-Carrying Fault-Tolerant Fabric (ECF), with authenticated identity/version, task and authority epoch, sequence, expiry, schema, completeness contract, content digest, claim references and provenance ancestry. Receivers validate transport/completeness, preserve dissent, audit source independence, and abstain/degrade if no trustworthy path remains. ECF does not replace the Replicated Constitutional Control Plane or Contracted Effect Gateway.
+
+Artifacts:
+- research/automation_pass57_2026-12-12.md
+- research/claim_evidence_matrix_pass57_addendum.md
+- research/contradictions_open_problems_pass57.md
+- mathematics/pass57_evidence_lineage_and_fault_paths.md
+- experiments/pass57_byzantine_communication_fault_backlog.md
+- falsification/pass57_immune_and_connective_tissue.md
+- sources/pass57_source_ledger.md
+- literature_map/pass57_byzantine_and_communication_reliability.md
+- architecture/pass57_evidence_carrying_fault_tolerant_fabric.md
