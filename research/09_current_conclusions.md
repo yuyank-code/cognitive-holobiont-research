@@ -447,3 +447,16 @@ Adopt CEG as a proposed enforcement boundary, not a claim of proven Holobiont sa
 
 ### Methodological caution
 Signatures establish sender identity and message integrity, not semantic truth. Graph connectivity is not epistemic independence. Attack suppression must be reported alongside false rejection, abstention, utility loss, latency and verifier cost.
+
+
+## Pass 58 update — capability recovery and information survival (2026-12-13)
+
+1. Output-level unlearning does not establish information deletion. ICML 2026 (Xu et al.) finds several forgetting behaviors reversible under minimal fine-tuning; AISTATS 2026 (Gao et al.) reports hidden features retaining discriminative information recoverable by linear probes in tested methods.
+2. Distillation can transfer the intended observable behavior while leaving latent capabilities behind (NeurIPS 2025 UNDO). Behavior transfer, capability deletion and capability recovery must be scored separately.
+3. Task-conditioned hypernetwork generation/unlearning has journal evidence in sequential vision (UnCLe, 2026), but does not demonstrate generation of an independently trained heterogeneous specialist from surviving peers.
+4. Exact parameter recovery is not universally impossible: Expand-and-Cluster (ICML 2024) identifies parameters up to symmetries for studied network classes. This result must not be extrapolated to arbitrary large transformers or finite black-box settings.
+5. Distinguish four targets: parameter recovery; behavioral imitation on a declared distribution; capability recovery across rare/OOD/adversarial/safety slices; and information deletion under a declared probe budget.
+6. “Data-free” is not “information-free.” Account for task embeddings, generators, pretrained priors, teachers, adapters, caches, memory, peer transcripts and synthetic data.
+7. The decisive regeneration test deletes target artifacts and compares peer-assisted recovery with a single learner receiving the same union of surviving evidence and compute.
+8. A replacement must pass a blind Capability Re-entry Gate; role-name continuity is not evidence of capability continuity. Insufficient surviving information is a valid outcome.
+9. No evidence in this pass establishes Holobiont peer regeneration, exact recovery of arbitrary specialists, or a universal impossibility theorem.
