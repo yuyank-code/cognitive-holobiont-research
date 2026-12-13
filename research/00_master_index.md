@@ -295,3 +295,21 @@ Artifacts:
 - sources/pass57_source_ledger.md
 - literature_map/pass57_byzantine_and_communication_reliability.md
 - architecture/pass57_evidence_carrying_fault_tolerant_fabric.md
+
+
+## Pass 58 — 2026-12-13: capability recoverability and information survival
+
+Investigates the Treatise's Hypernetwork DNA, distributed memory and self-healing ambition. New peer-reviewed evidence: ICML 2026 work on reversibility of LLM unlearning; AISTATS 2026 representation-level recovery of forgotten concepts; NeurIPS 2025 distillation-based unlearning robustness; ICML 2024 parameter identifiability up to symmetries. A September 2026 *Machine Learning* journal article (UnCLe) uses task-conditioned hypernetwork parameter generation for task-level unlearning on sequential vision benchmarks.
+
+Conclusion: output-level forgetting does not prove information deletion; distillation can transfer behavior while leaving latent capability; hypernetwork task generation is not peer regeneration; parameter recovery is possible in selected identifiable model classes but is not a general transformer guarantee. Separate parameter recovery, behavioral imitation, capability recovery and information deletion. The new Recoverability Ledger tracks checkpoints, adapters, data, teachers, generators, task embeddings, memory, caches and peer traces. The Capability Re-entry Gate requires blind rare/OOD/adversarial/safety testing and comparison with a single learner receiving the same union of surviving evidence.
+
+Artifacts:
+- research/automation_pass58_2026-12-13.md
+- research/claim_evidence_matrix_pass58_addendum.md
+- research/contradictions_open_problems_pass58.md
+- mathematics/pass58_information_survival_and_recoverability.md
+- experiments/pass58_capability_regeneration_audit.md
+- falsification/pass58_hypernetwork_dna_and_regeneration.md
+- sources/pass58_source_ledger.md
+- literature_map/pass58_recoverability_and_unlearning.md
+- architecture/pass58_recoverability_ledger_and_reentry_gate.md
