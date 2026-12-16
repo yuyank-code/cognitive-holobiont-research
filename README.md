@@ -326,3 +326,21 @@ Investigates whether organ diversity yields real fault tolerance or relocates co
 Conclusion: organ count and provider diversity do not establish independent failure. Add a Fault-Domain and Diversity Ledger (FDDL), task-conditional joint-failure measurement, aggregator/verifier fault injection and graceful-degradation evaluation. Robust outlier rejection must not mistake legitimate specialist disagreement for compromise. Holobiont-level resilience remains unproven pending matched-budget fault-injection tests.
 
 Artifacts: research/automation_pass53_2026-12-08.md; research/claim_evidence_matrix_pass53_addendum.md; research/contradictions_open_problems_pass53.md; mathematics/pass53_joint_failure_and_diversity.md; experiments/pass53_common_mode_fault_injection.md; falsification/pass53_resilience_and_common_mode.md; sources/pass53_source_ledger.md; literature_map/pass53_correlated_failure_and_resilience.md; architecture/pass53_fault_domain_and_diversity_ledger.md.
+
+
+## Latest research update — Pass 61 (2026-12-16)
+
+Pass 61 investigates the boundary between representation alignment, task-compatible stitching, feature transfer, causal computational transfer, capability acquisition and peer-assisted regeneration. New peer-reviewed evidence includes Smith et al. (ICML 2025), which shows functional stitchability can coexist with very different information; Chen et al. (NeurIPS 2025), which demonstrates selective linear feature/probe/SAE transfer across language models; Traft (UniReps/PMLR 2026), which studies engineered stitching across large vision-representation gaps; and Xu et al. (ICML 2026), which shows apparent LLM unlearning can be reversible. Chourasia & Shah (ICML 2023) further motivate deletion closure over cached computations and repeated releases. A provisional foundation-model stitching manuscript is explicitly classified as preprint-level.
+
+The central conclusion is that **stitchability is not semantic equivalence, feature transfer is not general computation transfer, and apparent forgetting is not proof of deletion**. The distinctive Holobiont claim—peer-assisted recovery of a deleted heterogeneous specialist after target-specific checkpoints, data, adapters, teacher access, traces and memory are removed—remains unproven. The next decisive work is a controlled stitching falsification suite, answer-versus-capability transfer test, and factorial capability-deletion experiment under matched compute, information, bandwidth, latency and verifier budgets.
+
+Pass 61 artifacts:
+- research/automation_pass61_2026-12-16.md
+- research/claim_evidence_matrix_pass61_addendum.md
+- research/contradictions_open_problems_pass61.md
+- mathematics/pass61_transfer_information_and_recoverability.md
+- experiments/pass61_stitching_and_regeneration_backlog.md
+- falsification/pass61_latent_transfer_and_regeneration.md
+- sources/pass61_source_ledger.md
+- literature_map/pass61_stitching_transfer_regeneration.md
+- architecture/pass61_capability_transfer_contract.md
