@@ -344,3 +344,18 @@ Pass 61 artifacts:
 - sources/pass61_source_ledger.md
 - literature_map/pass61_stitching_transfer_regeneration.md
 - architecture/pass61_capability_transfer_contract.md
+
+
+## Pass 62 — Recovery surface and information limits (2026-12-17)
+Pass 62 distinguishes true peer-assisted regeneration from restoration using surviving checkpoints, adapters, memory tokens, retrieval indexes, caches, traces, teachers or hypernetwork artifacts. New peer-reviewed evidence from ICML 2026 shows that apparent unlearning can be reversible after modest fine-tuning; ICLR 2026 demonstrates modular knowledge externalization into memory tokens; a 2026 scoping review maps multiple system-level deletion loci. These findings raise the standard for the Holobiont's regeneration claim.
+
+New architecture primitive: **Recovery Surface Ledger (RSL)**, inventorying every knowledge-bearing locus and classifying it as retained, destroyed, inaccessible, quarantined or unknown. Recovery outcomes must be labelled restore, recompose, retrain/distill, peer-infer or environmental relearning. The distinctive peer-assisted regeneration claim remains unproven.
+
+Pass 62 artifacts:
+- research/automation_pass62_2026-12-17.md
+- research/claim_evidence_matrix_pass62_addendum.md
+- research/contradictions_open_problems_pass62.md
+- mathematics/pass62_recovery_information_bounds.md
+- experiments/pass62_recovery_surface_factorial.md
+- literature_map/pass62_recovery_surface_and_unlearning.md
+- sources/pass62_source_ledger.md
