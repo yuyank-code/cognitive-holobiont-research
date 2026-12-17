@@ -369,3 +369,21 @@ Latent communication/compression has bounded peer-reviewed support, but no unive
 - What minimum fault-domain separation yields useful resilience per unit cost?
 - Can FDDL distinguish legitimate specialization from malicious outlier behavior?
 - Does a replicated control plane survive shared software, trust-root and deployment compromise?
+
+
+## Pass 62 update — 2026-12-17: recovery surface and deletion boundary
+
+1. Apparent behavioral forgetting is not proof that capability-relevant information was deleted; ICML 2026 reports reversibility after modest fine-tuning in tested LLM settings.
+2. Externalized memory tokens can restore deliberately externalized knowledge in a specific ICLR 2026 MLLM framework. This supports modular memory, not peer-assisted regeneration.
+3. Deletion must cover multiple loci: weights, adapters, merged/quantized exports, optimizer states, training records, retrieval indexes, caches, federated state, temporal traces, task vectors, bridges, hypernetworks and teacher access.
+4. Add Recovery Surface Ledger (RSL). Unknown artifacts must not be treated as destroyed. Recovery mode must be attributed as restore, recompose, retrain/distill, peer-infer or environmental relearning.
+5. Hypernetworks are established conditional weight generators in bounded settings; arbitrary recovery of unique capabilities after removal of all informative artifacts remains unsupported.
+6. Functional capability recovery and exact parameter reconstruction are separate outcomes. Compare held-out behavior, unrelated-capability retention, safety, cost and provenance.
+7. Shared hypernetwork/codec/memory roots are simultaneously potential recovery resources and common-mode compromise surfaces; test their joint compromise explicitly.
+
+### Open questions added
+- Can the RSL enumerate indirect copies and training leakage across organs?
+- What minimum peer-held information enables capability recovery above prior-only/generalist baselines?
+- Can independent auditors distinguish peer inference from hidden artifact restoration?
+- Can a shared generator be fault-domain independent of the organs it repairs?
+- What recovery utility justifies the complexity relative to warm standby or retraining?
