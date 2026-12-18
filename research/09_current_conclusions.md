@@ -387,3 +387,7 @@ Latent communication/compression has bounded peer-reviewed support, but no unive
 - Can independent auditors distinguish peer inference from hidden artifact restoration?
 - Can a shared generator be fault-domain independent of the organs it repairs?
 - What recovery utility justifies the complexity relative to warm standby or retraining?
+
+
+## Pass 63 update — 2026-12-18
+Hypernetwork DNA remains a plausible conditional parameter-generation/adaptation substrate, but regeneration is unproven. Continual knowledge fusion, adapter reuse and distillation are bounded transfer mechanisms, not evidence that a deleted heterogeneous specialist can be recovered from peers. Teacher-originated defects and output-style drift require explicit probing. The new Recovery-Root Independence requirement maps generator, teachers, memory, bridges, evaluator, signing roots and promotion gate as distinct dependencies. Next decisive test: Recovery Infrastructure Knockout under matched compute, information, latency and verifier budgets.
