@@ -359,3 +359,25 @@ Pass 62 artifacts:
 - experiments/pass62_recovery_surface_factorial.md
 - literature_map/pass62_recovery_surface_and_unlearning.md
 - sources/pass62_source_ledger.md
+
+
+## Latest research pass — Pass 63 (2026-12-18)
+
+Pass 63 investigates whether the Hypernetwork DNA and peer-assisted regeneration mechanism can survive failure or compromise of its own recovery infrastructure. New peer-reviewed evidence includes Recurrent-KIF (ACL 2025), SEFE (ICML 2025), CABLE (npj Artificial Intelligence 2025), and TKRL (IEEE JBHI 2026), plus a 2025 review of multi-teacher distillation and the 2024 hypernetwork review.
+
+The central conclusion is that **knowledge fusion, adapter reuse, distillation and parameter generation are bounded capabilities—not proof of peer-assisted regeneration**. Teacher-originated gaps and biases can propagate; answer-style drift can masquerade as forgetting; and multiple teachers may share evidence lineage. Pass 63 adds Recovery-Root Independence: generator, teachers, memory, bridges, evaluator, signing roots and promotion gate must be mapped as separate dependencies and tested for common-mode compromise. A generated organ is a candidate, never trusted by construction.
+
+The decisive next experiment is Recovery Infrastructure Knockout: factorially remove or poison the generator, teachers, target-specific artifacts, shared codecs and validator, then compare peer inference against restore, recomposition, distillation, retraining, generalist fallback and abstention under matched compute, information, latency and verifier budgets.
+
+Artifacts:
+- research/automation_pass63_2026-12-18.md
+- research/claim_evidence_matrix_pass63_addendum.md
+- research/contradictions_open_problems_pass63.md
+- mathematics/pass63_recovery_root_independence.md
+- experiments/pass63_recovery_infrastructure_knockout.md
+- falsification/pass63_hypernetwork_recovery.md
+- sources/pass63_source_ledger.md
+- literature_map/pass63_hypernetwork_recovery.md
+- architecture/pass63_recovery_root_independence.md
+
+Research/documentation only; no implementation or CI run is claimed.
