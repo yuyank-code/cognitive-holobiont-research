@@ -233,3 +233,15 @@ Artifacts: research/automation_pass53_2026-12-08.md; research/claim_evidence_mat
 The Hypernetwork DNA claim must be evaluated only after auditing every surviving knowledge-bearing locus. ICML 2026 evidence shows behavioral unlearning can be reversible; ICLR 2026 evidence shows external memory tokens can preserve and restore knowledge; a 2026 scoping review maps parameters, adapters, quantized exports, retrieval indexes, caches, federated states and temporal windows as possible persistence locations. Add a **Recovery Surface Ledger (RSL)** beside the Fault-Domain and Diversity Ledger. Classify recovery as restore, recompose, retrain/distill, peer-infer or environmental relearning. Only peer-infer directly tests the distinctive peer-assisted regeneration hypothesis. Add factorial deletion and common-mode generator/codec compromise experiments.
 
 Artifacts: research/automation_pass62_2026-12-17.md; research/claim_evidence_matrix_pass62_addendum.md; research/contradictions_open_problems_pass62.md; mathematics/pass62_recovery_information_bounds.md; experiments/pass62_recovery_surface_factorial.md; literature_map/pass62_recovery_surface_and_unlearning.md; sources/pass62_source_ledger.md.
+
+
+## Pass 63 — 2026-12-18
+- Report: research/automation_pass63_2026-12-18.md
+- Claim matrix: research/claim_evidence_matrix_pass63_addendum.md
+- Contradictions/open problems: research/contradictions_open_problems_pass63.md
+- Mathematics: mathematics/pass63_recovery_root_independence.md
+- Experiment: experiments/pass63_recovery_infrastructure_knockout.md
+- Falsification: falsification/pass63_hypernetwork_recovery.md
+- Sources: sources/pass63_source_ledger.md
+- Literature map: literature_map/pass63_hypernetwork_recovery.md
+- Architecture: architecture/pass63_recovery_root_independence.md
