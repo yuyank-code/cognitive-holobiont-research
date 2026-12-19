@@ -281,3 +281,108 @@ Pass 46 artifacts:
 - sources/pass46_source_ledger.md
 - literature_map/pass46_governed_distributed_memory.md
 - architecture/pass46_epistemic_memory_fabric.md
+
+
+
+## Research updates — Passes 47–51
+
+**Pass 47 — Meta-Organ governance:** bounded recursive self-modification with mutable cognitive, restricted constitutional and independent evaluation planes. Self-evolution can improve task completion while introducing safety regressions; changes require sandboxing, held-out evaluation, canary and rollback.
+
+**Pass 48 — Federation advantage:** evidence shows multi-agent benefits are task-dependent. The research requires organ ablations, evidence-ownership swaps, union-of-evidence single-model controls, best-of-K, MoE, adapter, ensemble and static-MAS comparisons under full resource parity.
+
+**Pass 49 — Preregistered evaluation:** defines causal estimands, independent task-family sampling, clustered uncertainty, power-analysis discipline and falsification criteria. Action-dependency metrics remain secondary until their edges are independently validated.
+
+**Pass 50 — Latent connective tissue:** peer-reviewed work supports bounded latent communication and compression, but not a universal shared latent language. Latent payloads can leak prompts and memory; use pair-/task-specific bridges, typed control envelopes, receiver-utility tests and fail-closed fallback.
+
+**Pass 51 — Communication security:** AgentLeak, CIA (ACL 2026), Out of Sight, Not Out of Mind (accepted EMNLP 2026) and AgentCIScope show that internal messages, topology, latent handoffs, caches and repeated interactions create privacy/integrity risks not visible in final-output audits. The Communication Security Envelope adds deterministic purpose/scope checks, minimum-sufficient disclosure, authenticated transport, transcript budgets, receiver isolation, lineage-aware revocation and independent channel auditing. Empirical leakage reduction is not a formal privacy guarantee; already-observed information cannot be assumed recallable.
+
+Pass 47–51 reports and supporting matrices, source ledgers, mathematical notes, experiments, falsification records and architecture specifications are listed in the repository's research index.
+
+
+## Latest research pass
+
+**Pass 52 — 2026-12-07** investigates the Hypernetwork DNA and self-healing claims by separating exact weight recovery, behavioral imitation, capability transfer from retained evidence, and recovery after strict erasure. New evidence includes the open-access 2025 survey of knowledge distillation in federated learning, FedFree (NeurIPS 2025), FedTED (IEEE TNNLS 2025), FedAK (Scientific Reports 2026), and ReTrace (ICLR 2026).
+
+The central conclusion is that heterogeneous capability transfer is feasible in bounded settings, but transfer is not proof of regeneration. Distillation depends on information encoded in teacher outputs, features, examples, public priors or generators. “Data-free” methods still rely on model priors and synthetic query distributions. ReTrace shows residual traces after purported unlearning can support reconstruction attacks; this is evidence of incomplete deletion, not recovery from no information.
+
+The new Regeneration Evidence Boundary inventories every surviving information source, estimates coverage of common/rare/OOD/safety-critical capability slices, and requires blind conformance, common-mode audits and canary promotion. The decisive experiment removes a specialist and independently varies where its unique capability-bearing information remains, including a strict-erasure condition and a single-model union-of-information baseline.
+
+Artifacts:
+- research/automation_pass52_2026-12-07.md
+- research/claim_evidence_matrix_pass52_addendum.md
+- research/contradictions_open_problems_pass52.md
+- mathematics/pass52_information_limits_and_capability_recovery.md
+- experiments/pass52_peer_assisted_regeneration_backlog.md
+- falsification/pass52_regeneration_claims.md
+- sources/pass52_source_ledger.md
+- literature_map/pass52_capability_recovery_and_distillation.md
+- architecture/pass52_regeneration_evidence_boundary.md
+
+
+## Pass 53 — 2026-12-08: correlated failure and federation resilience
+
+Investigates whether organ diversity yields real fault tolerance or relocates common-mode failure into shared model lineage, retrieval, memory, latent codec, hypernetwork, verifier, aggregator, control plane or deployment infrastructure. New evidence: Kim et al. (ICML 2025) on correlated LLM errors; Morante & Romero García-Rubio (Discover Informatics, 4 Nov 2026) on correlation-limited ensemble reliability; Bateman et al. (IEEE eScience 2026) on injected workflow faults; Uddin et al. (ACM Computing Surveys 2025) on robust federated-learning limitations under non-IID heterogeneity.
+
+Conclusion: organ count and provider diversity do not establish independent failure. Add a Fault-Domain and Diversity Ledger (FDDL), task-conditional joint-failure measurement, aggregator/verifier fault injection and graceful-degradation evaluation. Robust outlier rejection must not mistake legitimate specialist disagreement for compromise. Holobiont-level resilience remains unproven pending matched-budget fault-injection tests.
+
+Artifacts: research/automation_pass53_2026-12-08.md; research/claim_evidence_matrix_pass53_addendum.md; research/contradictions_open_problems_pass53.md; mathematics/pass53_joint_failure_and_diversity.md; experiments/pass53_common_mode_fault_injection.md; falsification/pass53_resilience_and_common_mode.md; sources/pass53_source_ledger.md; literature_map/pass53_correlated_failure_and_resilience.md; architecture/pass53_fault_domain_and_diversity_ledger.md.
+
+
+## Latest research update — Pass 61 (2026-12-16)
+
+Pass 61 investigates the boundary between representation alignment, task-compatible stitching, feature transfer, causal computational transfer, capability acquisition and peer-assisted regeneration. New peer-reviewed evidence includes Smith et al. (ICML 2025), which shows functional stitchability can coexist with very different information; Chen et al. (NeurIPS 2025), which demonstrates selective linear feature/probe/SAE transfer across language models; Traft (UniReps/PMLR 2026), which studies engineered stitching across large vision-representation gaps; and Xu et al. (ICML 2026), which shows apparent LLM unlearning can be reversible. Chourasia & Shah (ICML 2023) further motivate deletion closure over cached computations and repeated releases. A provisional foundation-model stitching manuscript is explicitly classified as preprint-level.
+
+The central conclusion is that **stitchability is not semantic equivalence, feature transfer is not general computation transfer, and apparent forgetting is not proof of deletion**. The distinctive Holobiont claim—peer-assisted recovery of a deleted heterogeneous specialist after target-specific checkpoints, data, adapters, teacher access, traces and memory are removed—remains unproven. The next decisive work is a controlled stitching falsification suite, answer-versus-capability transfer test, and factorial capability-deletion experiment under matched compute, information, bandwidth, latency and verifier budgets.
+
+Pass 61 artifacts:
+- research/automation_pass61_2026-12-16.md
+- research/claim_evidence_matrix_pass61_addendum.md
+- research/contradictions_open_problems_pass61.md
+- mathematics/pass61_transfer_information_and_recoverability.md
+- experiments/pass61_stitching_and_regeneration_backlog.md
+- falsification/pass61_latent_transfer_and_regeneration.md
+- sources/pass61_source_ledger.md
+- literature_map/pass61_stitching_transfer_regeneration.md
+- architecture/pass61_capability_transfer_contract.md
+
+
+## Pass 62 — Recovery surface and information limits (2026-12-17)
+Pass 62 distinguishes true peer-assisted regeneration from restoration using surviving checkpoints, adapters, memory tokens, retrieval indexes, caches, traces, teachers or hypernetwork artifacts. New peer-reviewed evidence from ICML 2026 shows that apparent unlearning can be reversible after modest fine-tuning; ICLR 2026 demonstrates modular knowledge externalization into memory tokens; a 2026 scoping review maps multiple system-level deletion loci. These findings raise the standard for the Holobiont's regeneration claim.
+
+New architecture primitive: **Recovery Surface Ledger (RSL)**, inventorying every knowledge-bearing locus and classifying it as retained, destroyed, inaccessible, quarantined or unknown. Recovery outcomes must be labelled restore, recompose, retrain/distill, peer-infer or environmental relearning. The distinctive peer-assisted regeneration claim remains unproven.
+
+Pass 62 artifacts:
+- research/automation_pass62_2026-12-17.md
+- research/claim_evidence_matrix_pass62_addendum.md
+- research/contradictions_open_problems_pass62.md
+- mathematics/pass62_recovery_information_bounds.md
+- experiments/pass62_recovery_surface_factorial.md
+- literature_map/pass62_recovery_surface_and_unlearning.md
+- sources/pass62_source_ledger.md
+
+
+## Latest research pass — Pass 63 (2026-12-18)
+
+Pass 63 investigates whether the Hypernetwork DNA and peer-assisted regeneration mechanism can survive failure or compromise of its own recovery infrastructure. New peer-reviewed evidence includes Recurrent-KIF (ACL 2025), SEFE (ICML 2025), CABLE (npj Artificial Intelligence 2025), and TKRL (IEEE JBHI 2026), plus a 2025 review of multi-teacher distillation and the 2024 hypernetwork review.
+
+The central conclusion is that **knowledge fusion, adapter reuse, distillation and parameter generation are bounded capabilities—not proof of peer-assisted regeneration**. Teacher-originated gaps and biases can propagate; answer-style drift can masquerade as forgetting; and multiple teachers may share evidence lineage. Pass 63 adds Recovery-Root Independence: generator, teachers, memory, bridges, evaluator, signing roots and promotion gate must be mapped as separate dependencies and tested for common-mode compromise. A generated organ is a candidate, never trusted by construction.
+
+The decisive next experiment is Recovery Infrastructure Knockout: factorially remove or poison the generator, teachers, target-specific artifacts, shared codecs and validator, then compare peer inference against restore, recomposition, distillation, retraining, generalist fallback and abstention under matched compute, information, latency and verifier budgets.
+
+Artifacts:
+- research/automation_pass63_2026-12-18.md
+- research/claim_evidence_matrix_pass63_addendum.md
+- research/contradictions_open_problems_pass63.md
+- mathematics/pass63_recovery_root_independence.md
+- experiments/pass63_recovery_infrastructure_knockout.md
+- falsification/pass63_hypernetwork_recovery.md
+- sources/pass63_source_ledger.md
+- literature_map/pass63_hypernetwork_recovery.md
+- architecture/pass63_recovery_root_independence.md
+
+Research/documentation only; no implementation or CI run is claimed.
+
+
+## Latest research pass — Pass 64 (2026-12-19)
+
+New synthesis: latent alignment is possible in bounded settings, but shared anchors, bridge code and evaluators create hidden common dependencies. Diversity must be traded against individual competence, not maximized. See [Pass 64 report](research/automation_pass64_2026-12-19.md) and supporting artifacts.

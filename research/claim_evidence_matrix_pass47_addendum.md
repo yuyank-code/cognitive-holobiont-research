@@ -1,0 +1,21 @@
+# Claim–Evidence Matrix Addendum — Pass 47
+
+| Treatise claim / hypothesis | New evidence | Assessment | Decisive test |
+|---|---|---|---|
+| A Meta-Organ can improve the system's own harness | RRSI evolves prompts, tools, memory and control flow around a frozen model; reports held-out transfer | **Supported in bounded form**; evolution costs more than the unevolved baseline and is limited to a finite search setup | Replicate across independent backbones, tool ecosystems and long horizons with full cost parity |
+| The federation can adapt its communication topology during a task | MANTA performs task-conditioned planning and one bounded topology repair | **Supported in bounded form**; same Gemma 4 backbone across methods, not heterogeneous specialists | Heterogeneous organs, randomized topology interventions, equal total tokens and external verification |
+| Experience can be converted into reusable procedural memory | Recuris localizes failures to skill memory, working state, invocation policy and checkers, then gates patches | **Promising**; outer Meta-Agent and gate remain fixed; some benchmarks lack cross-task held-out structure | Held-out task families, multiple generations, independent replication and poisoned experiences |
+| Self-evolution can improve capability without safety regression | SEABench finds increased completion alongside safety failures attributed to self-evolution in discovered trajectories | **Contradicted as a general assumption**; selected stress trajectories are not prevalence estimates | Pre-registered longitudinal tests with paired non-evolving controls and independent safety oracles |
+| Learned security principles can preserve lessons from failures | PRECEPT reduces recurrence and improves secure-functional code on held-out single-function tasks | **Promising but narrow**; test-defined vulnerabilities, one language, high evolution cost, repository-level limitations | Multi-language repository tasks, more seeds, independent static/runtime oracles |
+| A defense can safely learn policies from attacks | Self-evolving policy poisoning causes persistent over-refusal; false-positive labels can self-poison | **Not guaranteed**; evaluated on one defense and injection-susceptible settings | Cross-defense replication, benign boundary tests, adversarial and non-adversarial poisoning |
+| Shared experience can be promoted to skills safely | PoisonedEvolution embeds inert target behaviors into skill artifacts at 10% attacker support | **Evidence-promotion boundary is vulnerable**; no harmful execution measured | Provenance diversity, source trust, causal attribution and artifact execution tests |
+| Recovery/replanning preserves original protections | ARGUS reports no observed protection-loss events under its enforcement model | **Promising bounded support**; one executable MCP/Skill environment and threat model | Topology changes, organ replacement, permission narrowing and malicious coordinator tests |
+| The Meta-Organ can modify its own evaluator and constitutional rules safely | RQGM explores co-evolving agents/evaluators; no general safe authority transfer is established | **Speculative/high risk** | Independent anchor evaluators, epoch separation, external approval and evaluator-compromise tests |
+| Self-modification creates an advantage specific to a heterogeneous Holobiont | Existing evidence mostly uses frozen backbones, one model family or one target agent | **Unproven** | Same changes and memory substrate compared across single model, MoE, ensemble, static MAS and heterogeneous federation under matched budgets |
+
+## Evidence classes
+
+- **Peer-reviewed prior foundation:** Darwin Gödel Machine (ICLR 2026) is a bounded precedent for archive-based code-level agent evolution; it is not new evidence in this pass and changes a coding harness around frozen models.
+- **Preprints:** RRSI, Recuris, MANTA, SEABench, PRECEPT, Poisoning Self-Evolving Security Policies, PoisonedEvolution, ARGUS, RQGM.
+- **Inference:** the Evolution Governance Envelope and its three-plane separation.
+- **Unresolved:** safe multi-generation adaptation of heterogeneous specialist populations, autonomous evaluator evolution, and constitutional self-modification.

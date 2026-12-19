@@ -291,3 +291,103 @@ Prefer a layered Resource-Aware Orchestration Plane with progress-guided task ro
 - Can revocation reach every cache, vector index, summary, and already-exposed context within a declared bound?
 - Can causal-use attribution be made reliable enough for online control rather than post-incident analysis?
 - Does a heterogeneous federation gain anything beyond a single model when both receive the same governed memory and evidence?
+
+
+
+## Pass 47 update — bounded recursive self-modification
+
+The Meta-Organ may propose changes to mutable cognitive components, but must not self-promote authority, trust roots, safety policy or evaluator control. Evidence supports bounded harness, memory and topology evolution; endogenous safety regressions and experience poisoning contradict the assumption that task improvement implies system improvement. Require independent held-out evaluation, security regression, sandbox, canary, rollback and immutable lineage.
+
+## Pass 48 update — collective advantage remains unproven
+
+Multi-agent benefits are task-dependent; stronger single agents and sequential workflows often erase coordination gains. A federation-specific claim must survive union-of-evidence single-model, best-of-K, MoE, adapters, ensemble and static-MAS controls. Admit federation only when complementary evidence, true parallelism, modality specialization, independent verification or fault isolation creates positive marginal verified utility after full cost.
+
+## Pass 49 update — causal evaluation discipline
+
+Cross organ identity with evidence ownership. Use receiver self-substitution, evidence union, ablations and counterfactual payloads. Cluster uncertainty by independent task family; raw repeated model calls are not independent samples. Resource parity is a vector, not token count. Inferred collaboration graphs remain secondary until causal edges are validated.
+
+## Pass 50 update — selective latent connective tissue
+
+Latent communication/compression has bounded peer-reviewed support, but no universal shared latent language is established. Use pair-/task-specific bridges, typed provenance/scope/version envelopes, counterfactual receiver-utility tests, privacy checks and fail-closed structured fallback. Representation alignment is not proof of example-specific information transfer.
+
+## Pass 51 update — compositional communication security
+
+1. Audit internal channels, not only final outputs. AgentLeak reports 68.8% inter-agent-message leakage and 68.9% any-channel exposure in its benchmark; these are benchmark-specific rates.
+2. Topology is sensitive metadata. CIA (ACL 2026) reports average AUC 0.87 and peak 0.99 for black-box topology inference in tested systems.
+3. Latent interventions can reactivate attack-associated effects in clean execution, particularly in inter-agent KV handoffs (accepted EMNLP 2026 preprint).
+4. AgentCIScope reports context-specific disclosure failures and increased leakage under repeated task execution; evaluate cumulative exposure across rounds and cross-task joins.
+5. ICLC's reported reduction from 0.747 to 0.398 is an empirical metric, not differential privacy or a zero-leakage guarantee.
+6. Separate identity, integrity, confidentiality, authorization, semantic validity and safety. Signatures authenticate origin/integrity; encryption protects transport; neither proves truthful or authorized use by a legitimate receiver.
+7. Revocation applies to controlled stores, caches and derived projections by lineage/version. It cannot recall information already observed or learned by an unconstrained recipient.
+8. Extend the Selective Auditable Latent Fabric with deterministic purpose/scope checks, minimum-sufficient disclosure, authenticated transport, topology-aware controls, cumulative transcript budgets, receiver isolation, lineage-aware revocation and independent audit instrumentation.
+9. Report per-channel leakage and end-to-end any-channel exposure separately; declare attacker knowledge, query budget, prior, sensitive attributes and aggregation denominator.
+10. No evidence establishes end-to-end privacy, secure universal latent communication, perfect revocation or a Holobiont-specific privacy advantage.
+
+
+## Pass 52 update — regeneration versus reconstruction (2026-12-07)
+
+1. Separate exact-weight recovery, behavioral imitation, capability transfer from retained evidence, backup restoration, and recovery after strict erasure. They are not interchangeable claims.
+2. Heterogeneous federated knowledge distillation is feasible in bounded settings through logits, features, prototypes, proxy data and data-free generators (open-access 2025 survey; FedFree NeurIPS 2025; FedTED IEEE TNNLS 2025; FedAK Scientific Reports 2026).
+3. “Data-free” does not mean information-free. Synthetic generators, pretrained model priors, teacher outputs and public corpora are information sources whose coverage and provenance must be disclosed.
+4. Distillation can transfer only behavior represented by the teacher over the queried/covered input distribution. Rare capabilities may be absent from the proxy distribution even when aggregate accuracy recovers.
+5. ReTrace (ICLR 2026) shows residual traces after machine unlearning can support reconstruction attacks in its evaluated settings. This is a warning that deletion may be incomplete, not evidence that a capability can be recovered after all distinguishing information has been removed.
+6. No direct evidence in Pass 52 demonstrates autonomous regeneration of an independently trained specialist after its unique capability-bearing information is removed from every surviving organ, cache, dataset and shared generator.
+7. The information-theoretic question must be posed with an explicit observation model: if two candidate lost capabilities induce indistinguishable surviving-state distributions under the same permitted prior, no recovery procedure can reliably identify which was lost.
+8. Capability recovery must be evaluated on rare, OOD, adversarial, calibration and safety slices, not aggregate accuracy alone.
+9. A single model given the same union of permitted surviving evidence and compute is a mandatory baseline. Peer assistance is distinctive only if it adds value beyond that baseline.
+10. Shared hypernetworks, generators, teachers, codecs and datasets are common-mode recovery dependencies. Their compromise can reproduce the original blind spot in every replacement.
+11. Do not reintegrate a replacement until provenance, authorization, blind conformance, rare-slice retention, safety, calibration and rollback checks pass.
+12. “Not recoverable from currently retained information” is an acceptable system diagnosis; it is preferable to fabricating continuity.
+
+### New unresolved questions
+- What is the minimum evidence coverage needed to recover rare specialist capabilities?
+- Can peer-assisted recovery outperform a single learner with the same union of evidence and compute?
+- How much information is lost by episodic summarization before it becomes unrecoverable for a future replacement?
+- Can independent recovery sources reduce common-mode blind spots?
+- How should uncertainty about recovery be calibrated when the original specialist is unavailable for direct comparison?
+
+
+## Pass 53 update — common-mode failure and federation resilience (2026-12-08)
+
+1. Organ count, provider diversity, architecture labels and prompt variation do not prove independent failure. Measure task-conditional joint correctness/failure and preserve confidence intervals.
+2. Morante & Romero García-Rubio (Discover Informatics, 4 Nov 2026) derive \(N_{eff}=N/[1+(N-1)\rho]\) for the variance of an exchangeable equal-competence/equal-correlation ensemble. This is a diagnostic under assumptions, not a universal information metric. Their MMLU illustration reports approximately 0.85 correlation for same-model temperature/persona variants and 0.38 across five developers; these are not universal constants.
+3. Kim et al. (ICML 2025) evaluate >350 models and find substantial overlap in errors, including cross-provider/architecture correlation. Higher individual capability does not guarantee error independence.
+4. Agent Error Simulator (IEEE eScience 2026) shows format, logic and tool-call faults can be injected reproducibly; in its bounded hierarchical workflow, aggregator-level logic injection caused catastrophic failure. The aggregator and verifier must be fault-injection targets, not assumed-trusted endpoints.
+5. Robust federated aggregation literature warns that non-IID benign updates may look like outliers. Specialist disagreement is not by itself evidence of compromise.
+6. Replicas can share software, policy, trust-root, data, codec and deployment defects. Replication addresses some crash failures but not automatically common-mode semantic failures.
+7. Add Fault-Domain and Diversity Ledger (FDDL): declared dependency graph plus empirically measured task-conditional joint failure, conditional failure lift, recovery behavior and cost.
+8. Evaluate local, shared and compound faults: retrieval poisoning, prompt/policy regression, latent codec/hypernetwork compromise, aggregator/verifier defect, trust-root compromise, tool outage and deployment regression.
+9. Use evidence-lineage-aware aggregation: copies or descendants of one upstream claim are not independent votes. Retain provenance, disagreement, abstention and verifier lineage.
+10. Evaluate graceful degradation and lower-tail utility, not only average completion. Separate detection, quarantine, recovery, correctness, safety and availability.
+11. Compare federation against single-model, same-model replicas, cross-provider ensembles, MoE, static MAS, warm standby and independently verified workflows under full resource accounting.
+12. No evidence yet establishes Holobiont-level Byzantine resilience, zero common-mode failure or superiority over simpler redundancy schemes.
+
+### New open questions
+- Which task-conditional dependencies dominate joint failures in the selected organ set?
+- Can empirical failure diversity be maintained as models/providers update?
+- How independent is the verifier from workers, their data, prompts and orchestration?
+- What minimum fault-domain separation yields useful resilience per unit cost?
+- Can FDDL distinguish legitimate specialization from malicious outlier behavior?
+- Does a replicated control plane survive shared software, trust-root and deployment compromise?
+
+
+## Pass 62 update — 2026-12-17: recovery surface and deletion boundary
+
+1. Apparent behavioral forgetting is not proof that capability-relevant information was deleted; ICML 2026 reports reversibility after modest fine-tuning in tested LLM settings.
+2. Externalized memory tokens can restore deliberately externalized knowledge in a specific ICLR 2026 MLLM framework. This supports modular memory, not peer-assisted regeneration.
+3. Deletion must cover multiple loci: weights, adapters, merged/quantized exports, optimizer states, training records, retrieval indexes, caches, federated state, temporal traces, task vectors, bridges, hypernetworks and teacher access.
+4. Add Recovery Surface Ledger (RSL). Unknown artifacts must not be treated as destroyed. Recovery mode must be attributed as restore, recompose, retrain/distill, peer-infer or environmental relearning.
+5. Hypernetworks are established conditional weight generators in bounded settings; arbitrary recovery of unique capabilities after removal of all informative artifacts remains unsupported.
+6. Functional capability recovery and exact parameter reconstruction are separate outcomes. Compare held-out behavior, unrelated-capability retention, safety, cost and provenance.
+7. Shared hypernetwork/codec/memory roots are simultaneously potential recovery resources and common-mode compromise surfaces; test their joint compromise explicitly.
+
+### Open questions added
+- Can the RSL enumerate indirect copies and training leakage across organs?
+- What minimum peer-held information enables capability recovery above prior-only/generalist baselines?
+- Can independent auditors distinguish peer inference from hidden artifact restoration?
+- Can a shared generator be fault-domain independent of the organs it repairs?
+- What recovery utility justifies the complexity relative to warm standby or retraining?
+
+
+## Pass 63 update — 2026-12-18
+Hypernetwork DNA remains a plausible conditional parameter-generation/adaptation substrate, but regeneration is unproven. Continual knowledge fusion, adapter reuse and distillation are bounded transfer mechanisms, not evidence that a deleted heterogeneous specialist can be recovered from peers. Teacher-originated defects and output-style drift require explicit probing. The new Recovery-Root Independence requirement maps generator, teachers, memory, bridges, evaluator, signing roots and promotion gate as distinct dependencies. Next decisive test: Recovery Infrastructure Knockout under matched compute, information, latency and verifier budgets.
