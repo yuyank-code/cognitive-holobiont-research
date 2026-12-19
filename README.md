@@ -381,3 +381,8 @@ Artifacts:
 - architecture/pass63_recovery_root_independence.md
 
 Research/documentation only; no implementation or CI run is claimed.
+
+
+## Latest research pass — Pass 64 (2026-12-19)
+
+New synthesis: latent alignment is possible in bounded settings, but shared anchors, bridge code and evaluators create hidden common dependencies. Diversity must be traded against individual competence, not maximized. See [Pass 64 report](research/automation_pass64_2026-12-19.md) and supporting artifacts.
