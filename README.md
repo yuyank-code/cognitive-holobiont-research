@@ -71,6 +71,13 @@ The originating document, The_Cognitive_Holobiont_Treatise.pdf, is the project's
 
 ## Latest research pass
 
+**Pass 47 — 2026-12-20** revisits connective tissue under newer controlled evidence. LatentCommBench (2 Dec 2026 arXiv preprint) compares seven latent methods against single-model and text baselines in shared-input and private-evidence settings with explicit byte/latency accounting. It reports no average advantage for the evaluated latent methods and diagnoses content-insensitive messages, KV-context contamination, numerical fragility, and low evidence signal-to-noise. This is important negative evidence, not a final verdict: it is a preprint and must be independently replicated. Interlat (ACL 2026), LatentMAS, and direct alignment studies remain bounded positive feasibility evidence.
+
+A Nature Machine Intelligence study summarized by MIT Media Lab finds collaboration depends on task and baseline capability across 260 configurations with matched per-system compute ceilings. It reports that coordination can help complementary research tasks and harm sequential tasks; its fitted capability threshold is not universal. HiddenBench (ICML 2026) separately shows that agents often fail to surface distributed private information, while structured elicitation can improve collective reasoning.
+
+**Current decision:** typed, provenance-bearing messages are the default connective tissue. Latent payloads are opt-in per validated sender–receiver–task–version pair, admitted only after true-versus-deranged/zero/self-generated causal tests and full byte, latency, memory, privacy, and security accounting. See the Pass 47 artifacts in the research index.
+
+
 **Pass 44 — 2026-11-29** investigates operational continuity across model, harness, memory, host, and organ replacement. It separates lineage continuity from behavioral fidelity, evidence/memory portability, external-effect continuity, and service continuity.
 
 New evidence includes Runtime-Independent Persistent Agents (arXiv preprint + Enoch reference implementation), Towards Identity-Preserving LLM Agents under Model Transition (5,760-run preprint), Does Your Agent's Memory Survive a Model Upgrade? (48-history preprint under review), LIMBO exactly-once tool-effect evaluation (25,930-episode Microsoft Research/arXiv preprint), State-Transfer Auditing (240 controlled fault-injection trajectories), Harness Continual Learning, and ESAA-Conversational event-sourced handoff.
