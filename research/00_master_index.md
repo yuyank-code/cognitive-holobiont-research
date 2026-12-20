@@ -1,6 +1,6 @@
 # Master Research Index
 
-Latest committed pass: **Pass 46 — 2026-12-01**. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
+Latest committed pass: **Pass 47 — 2026-12-20**. The originating Treatise/PDF remains the project's hypothesis/specification source, not established science.
 
 ## Current synthesis — Pass 42
 
@@ -187,3 +187,23 @@ Pass 46 artifacts:
 - sources/pass46_source_ledger.md
 - literature_map/pass46_governed_distributed_memory.md
 - architecture/pass46_epistemic_memory_fabric.md
+
+
+## Pass 47 — 2026-12-20: latent communication under controlled cost and causal tests
+
+The Treatise's connective-tissue proposal is technically feasible in selected model pairs, but new evidence requires a stricter conclusion about practical utility. LatentCommBench (arXiv preprint, 2 Dec 2026) compares seven methods in shared-input and private-evidence settings with single-model and text baselines plus byte/latency accounting. It reports no average advantage for evaluated latent methods and identifies content-insensitive payload effects, KV-context contamination, numerical fragility, and poor evidence signal-to-noise. This is important negative evidence, but remains a preprint requiring independent replication. Interlat (ACL 2026), LatentMAS, and direct latent-alignment work remain bounded positive feasibility evidence; these studies are not directly comparable without matched tasks and budgets.
+
+A Nature Machine Intelligence study summarized by MIT Media Lab evaluates 260 agent configurations under per-system compute ceilings and finds collaboration strongly task- and capability-dependent. The reported saturation rule is explicitly not universal and does not generalize reliably to an entirely held-out benchmark. HiddenBench (ICML 2026) adds a distinct failure: agents often fail to elicit unshared private information, while structured protocols help.
+
+**Updated architecture conclusion:** default to typed, provenance-bearing evidence and treat latent payloads as an opt-in fast path for validated sender–receiver–task–version combinations. Require true-versus-deranged/zero/self-generated causal tests, receiver necessity, and full byte/latency/memory/security accounting. Keep cache isolation, version checks, revocation, and a structured fallback. Latent transfer is not “lossless” merely because tensor values are transmitted.
+
+Artifacts:
+- research/automation_pass47_2026-12-20.md
+- research/claim_evidence_matrix_pass47_addendum.md
+- research/contradictions_open_problems_pass47.md
+- mathematics/pass47_causal_channel_value.md
+- experiments/pass47_latent_channel_rebenchmark.md
+- falsification/pass47_latent_communication_utility.md
+- sources/pass47_source_ledger.md
+- literature_map/pass47_latent_comm_cost_audit.md
+- architecture/pass47_hybrid_auditable_connective_tissue.md
