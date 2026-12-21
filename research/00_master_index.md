@@ -207,3 +207,21 @@ Artifacts:
 - sources/pass47_source_ledger.md
 - literature_map/pass47_latent_comm_cost_audit.md
 - architecture/pass47_hybrid_auditable_connective_tissue.md
+
+
+## Pass 48 — 2026-12-21: collective information discovery and Byzantine-safe coordination
+
+HiddenBench (ICML 2026) shows that multi-agent systems can fail to surface distributed private evidence even when individual models can reason with the complete information; structured elicitation improves performance in the tested setting. SAC (EMNLP 2026) provides conditional graph-based Byzantine influence containment, while ProtocolBench (ICML 2026) demonstrates that communication protocol choice materially affects latency, bytes, task success and fail-storm recovery. A consensus-game preprint exposes liveness failures; MAS-FIRE provides useful fault-injection taxonomy evidence with venue status still unverified.
+
+The revised architecture is the Collective Evidence Protocol (CEP): explicit evidence inventories, targeted elicitation, provenance/source-lineage validation, preservation of minority evidence, bounded Byzantine filtering, protocol routing and deterministic commit/abstention. Discovery, admission, synthesis, safety and liveness must be measured separately. Consensus is neither truth nor proof that all private information was surfaced.
+
+Artifacts:
+- research/automation_pass48_2026-12-21.md
+- research/claim_evidence_matrix_pass48_addendum.md
+- research/contradictions_open_problems_pass48.md
+- mathematics/pass48_collective_evidence_and_liveness.md
+- experiments/pass48_collective_evidence_backlog.md
+- falsification/pass48_collective_coordination.md
+- sources/pass48_source_ledger.md
+- literature_map/pass48_collective_information_and_byzantine_coordination.md
+- architecture/pass48_collective_evidence_protocol.md
