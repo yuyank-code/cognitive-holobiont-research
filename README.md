@@ -288,3 +288,21 @@ Pass 46 artifacts:
 - sources/pass46_source_ledger.md
 - literature_map/pass46_governed_distributed_memory.md
 - architecture/pass46_epistemic_memory_fabric.md
+
+
+## Latest research update — Pass 48 (2026-12-21)
+
+Pass 48 investigates collective information discovery and Byzantine-safe coordination. HiddenBench (ICML 2026) finds severe private-information pooling failures: multi-agent accuracy is reported at 30.1% under distributed information versus 80.7% for a single agent given complete information; structured elicitation helps, but scaling can worsen the failure. SAC (EMNLP 2026) provides conditional decentralized Byzantine filtering, while ProtocolBench (ICML 2026) shows protocol choice changes success, latency, byte overhead and fail-storm recovery. A consensus-game preprint reports liveness failures even in benign settings; MAS-FIRE offers fault-injection evidence but its venue status is not verified.
+
+**Current decision:** introduce a Collective Evidence Protocol above the typed communication layer: explicit present/absent/inaccessible/not-checked inventories, targeted elicitation, provenance and source-dependency validation, preservation of minority evidence, bounded Byzantine filtering, and separate semantic proposal from deterministic commit. A missing report is not evidence of absence; a quorum is not a truth oracle; no safe quorum means typed abstention. Holobiont-specific superiority remains unproven.
+
+Pass 48 artifacts:
+- research/automation_pass48_2026-12-21.md
+- research/claim_evidence_matrix_pass48_addendum.md
+- research/contradictions_open_problems_pass48.md
+- mathematics/pass48_collective_evidence_and_liveness.md
+- experiments/pass48_collective_evidence_backlog.md
+- falsification/pass48_collective_coordination.md
+- sources/pass48_source_ledger.md
+- literature_map/pass48_collective_information_and_byzantine_coordination.md
+- architecture/pass48_collective_evidence_protocol.md
