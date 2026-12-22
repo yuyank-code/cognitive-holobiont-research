@@ -225,3 +225,19 @@ Artifacts:
 - sources/pass48_source_ledger.md
 - literature_map/pass48_collective_information_and_byzantine_coordination.md
 - architecture/pass48_collective_evidence_protocol.md
+
+
+## Pass 49 — 2026-12-22: latent interoperability and semantic transfer
+
+Peer-reviewed ACL/EMNLP 2026 work establishes bounded feasibility for latent communication (Interlat), receiver-oriented cross-agent compression (LatCom), and hybrid latent/text protocols (HyLaT). But successful model stitching is not evidence of shared semantics (Smith et al., ICML 2025), and collaboration may become net-negative as single-agent capability increases (Nature Machine Intelligence 2026). The architecture decision is a two-plane connective fabric: typed, inspectable control plane plus opt-in, versioned latent data plane. Admission requires receiver-necessity, true-versus-deranged and self-generation controls, held-out task utility, cost parity, security and drift validation.
+
+Artifacts:
+- research/automation_pass49_2026-12-22.md
+- research/claim_evidence_matrix_pass49_addendum.md
+- research/contradictions_open_problems_pass49.md
+- mathematics/pass49_latent_interface_value.md
+- experiments/pass49_latent_interoperability_backlog.md
+- falsification/pass49_latent_semantics_and_synergy.md
+- sources/pass49_source_ledger.md
+- literature_map/pass49_latent_interoperability.md
+- architecture/pass49_two_plane_connective_fabric.md
