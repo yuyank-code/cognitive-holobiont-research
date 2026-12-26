@@ -386,3 +386,10 @@ Research/documentation only; no implementation or CI run is claimed.
 ## Latest research pass — Pass 64 (2026-12-19)
 
 New synthesis: latent alignment is possible in bounded settings, but shared anchors, bridge code and evaluators create hidden common dependencies. Diversity must be traded against individual competence, not maximized. See [Pass 64 report](research/automation_pass64_2026-12-19.md) and supporting artifacts.
+
+
+## Latest research pass — Pass 65 (2026-12-26)
+
+Pass 65 investigates redundancy-coded recovery versus actual specialist regeneration. Peer-reviewed systems work (COIN/ISIT 2024, ReCycle/SOSP 2024, SWIFT/IEEE TPDS 2024) demonstrates bounded coded inference, worker rerouting, and replica/log-based training-state recovery. A 2025 decentralized-FL preprint reports partial mitigation of persistent client dropout without exact reconstruction of missing client data. ICML 2024 and an ACM Computing Surveys 2025 systematic review reinforce that Byzantine robustness is conditional on sampling, heterogeneity and threat assumptions.
+
+**Conclusion:** replication, replay, substitution and coded inference can improve availability when information is retained; none demonstrates recovery of a deleted heterogeneous specialist after target-unique information and privileged channels are removed. The Pass 52 destruction experiment is extended with explicit coded-redundancy controls and common-cause deletion/fault factors. See [Pass 65 report](research/automation_pass65_2026-12-26.md), [source ledger](sources/pass65_source_ledger.md), and [experiment backlog](experiments/pass65_redundancy_and_recovery_backlog.md).
