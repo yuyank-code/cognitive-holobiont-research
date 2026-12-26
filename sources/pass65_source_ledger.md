@@ -1,0 +1,8 @@
+# Pass 65 source ledger — 2026-12-26
+
+1. Jhunjhunwala, D., Jali, N., Joshi, G., & Wang, S. (2024). **Erasure-Coded Neural Network Inference via Fisher Averaging.** ISIT 2024, peer-reviewed. https://research.ibm.com/publications/erasure-coded-neural-network-inference-via-fisher-averaging
+2. Gandhi, S., Zhao, M., Skiadopoulos, A., & Kozyrakis, C. (2024). **ReCycle: Resilient Training of Large DNNs using Pipeline Adaptation.** ACM SOSP 2024, peer-reviewed. https://mast.stanford.edu/pubs/recycle_resilient_training_of_large_dnns_using_pipeline_adaptation/
+3. Zhong, Y., Sheng, G., Liu, J., Yuan, J., & Wu, C. (2024). **SWIFT: Expedited Failure Recovery for Large-scale DNN Training.** IEEE Transactions on Parallel and Distributed Systems 35(9), 1644–1656, peer-reviewed. https://ieeexplore.ieee.org/abstract/document/10601499
+4. Stępka, I., Gisolfi, N., Trębacz, K., & Dubrawski, A. (2025). **Mitigating Persistent Client Dropout in Asynchronous Decentralized Federated Learning.** arXiv:2508.01807, preprint (not peer-reviewed status verified here). https://arxiv.org/abs/2508.01807
+5. Allouah, Y. et al. (2024). **Byzantine-Robust Federated Learning: Impact of Client Subsampling and Local Updates.** Proceedings of the 41st International Conference on Machine Learning, PMLR 235:1078–1114, peer-reviewed. https://proceedings.mlr.press/v235/allouah24a.html
+6. Uddin, M.P. et al. (2025). **A Systematic Literature Review of Robust Federated Learning: Issues, Solutions, and Future Research Directions.** ACM Computing Surveys 57(10), article 245, peer-reviewed systematic review. https://hdl.handle.net/2440/153078
