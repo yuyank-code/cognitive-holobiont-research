@@ -5,6 +5,8 @@
 - Zhan et al., **Agensh: Scaling Organizational Intelligence to 1,024 Agents**, September 2026. Self-organized asynchronous workers and shared workspace/context; arXiv preprint. https://www.microsoft.com/en-us/research/publication/agensh-scaling-organizational-intelligence-to-1024-agents/
 - Yang et al., **When 20 Agents Fail to Sort**, Findings ACL 2026. Distributed-sorting coordination failures and CAMOC mitigation; peer-reviewed. https://aclanthology.org/2026.findings-acl.1698/
 
+- Microsoft, **Agensh 1.6 release notes**, 29 December 2026. Project release broadens the harness/skill to general tasks and multiple coding-agent backends; vendor-maintained release information, not independent peer-reviewed validation. https://github.com/microsoft/Agensh
+
 ## State continuity and causal failure diagnosis
 - Jia et al., **Causal Decomposition of LLM Agent Failure via Oracle-State Intervention**, REALM 2026. Post-failure oracle state restores <10% of failures in tested WebArena configurations; continuous oracle state improves success 19–38%; peer-reviewed workshop paper. https://aclanthology.org/2026.realm-1.6/
 
